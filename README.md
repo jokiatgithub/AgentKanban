@@ -128,7 +128,7 @@ Apply the D1 schema and seed agents against the configured remote database:
 npm run db:setup
 ```
 
-The database binding and remote database ID live in `wrangler.jsonc`.
+The database binding lives in `wrangler.jsonc`. Before using remote D1 commands, replace the placeholder `database_id` with your own Cloudflare D1 database ID.
 
 ## Running The Worker
 
