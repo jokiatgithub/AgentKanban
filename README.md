@@ -124,6 +124,16 @@ Apply the D1 schema and seed agents locally:
 npm run db:setup:local
 ```
 
+Reset local D1 into the curated demo snapshot state:
+
+```bash
+npm run db:demo:reset:local
+```
+
+This local-only command applies `schema.sql`, clears the demo tables, and
+imports the public-safe fixtures from `snapshots/` into agents, goals, tasks,
+comments, documents, and activity.
+
 Apply the D1 schema and seed agents against the configured remote database:
 
 ```bash
@@ -190,6 +200,7 @@ npm run typecheck         # Type-check the Worker
 npm run dev               # Build agent configs, then run wrangler dev
 npm run deploy            # Build agent configs, then deploy with Wrangler
 npm run db:setup:local    # Create local D1 schema and seed agents
+npm run db:demo:reset:local # Reset local D1 to the curated snapshot demo state
 npm run db:setup          # Create remote D1 schema and seed agents
 npm run test:flow -- http://localhost:8787 your-local-api-secret
 ```

@@ -14,6 +14,7 @@
     "db:seed:local": "wrangler d1 execute agent-kanban-db --local --file=scripts/seed-agents.sql",
     "db:setup": "npm run db:schema && npm run db:seed",
     "db:setup:local": "npm run db:schema:local && npm run db:seed:local",
+    "db:demo:reset:local": "node scripts/reset-demo-data.mjs",
     "test:flow": "bash scripts/test-flow.sh"
   },
   "dependencies": {

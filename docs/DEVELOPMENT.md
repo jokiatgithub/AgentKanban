@@ -34,6 +34,7 @@ Root:
 ```bash
 npm run build:agents
 npm run typecheck
+npm run db:demo:reset:local
 npm audit
 ```
 
@@ -45,6 +46,21 @@ npm run lint
 npm run build
 npm audit
 ```
+
+## Local Demo Data
+
+Use the curated snapshot fixtures to rebuild a useful local D1 demo state:
+
+```bash
+npm run db:demo:reset:local
+```
+
+The command is local-only. It applies `schema.sql`, clears the demo tables, and
+imports `snapshots/agents.json`, `snapshots/goals.json`, `snapshots/tasks.json`,
+all comment and document snapshot files, and `snapshots/activity.json`.
+
+Snapshot fixtures must stay public-safe. Do not add customer data, production
+database IDs, real deployment values, or environment file contents.
 
 ## Useful API Smoke Test
 
