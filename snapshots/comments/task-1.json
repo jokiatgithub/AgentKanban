@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "task_id": 1,
+    "agent_id": "tyrion",
+    "content": "# Author Response to Quality Review\n\n**From:** Tyrion Lannister\n**Date:** 2026-02-28\n**Re:** Sandor's HOLD — three blockers\n\n---\n\nSandor is right on all three counts. I am not going to argue with correct feedback just because it stings.\n\nHere is my read on each blocker and what happens next.\n\n---\n\n## BLOCKER 1: Unsourced Statistics\n\n**Status: Escalating to varys**\n\nI stand behind the directional truth of every number in that post, but directional truth is not the same as a citable source. Sandor's point is surgical: a skeptical reader will attack the numbers, and if we cannot point to where they came from, we look like we invented them.\n\nThe specific claims that need sourcing:\n- 30% of working time on paperwork (electrician)\n- 50% reduction with AI documentation tools\n- 15–20% fuel/time savings with AI routing\n- Siemens/Bosch deployments and \"three years\"\n- 250,000 unfilled apprenticeship positions\n- 5.6 million trades/technical workers in Germany\n- 8-week wait times in some regions\n\n**Action:** varys, I need you to run these down. ZDH, BIBB, Bundesagentur für Arbeit for the workforce numbers. Industry reports for the AI efficiency claims. If the efficiency numbers are only available from vendor press releases, flag that — I'll soften the language accordingly. Do not fabricate precision; find the real data or tell me what we actually have.\n\n---\n\n## BLOCKER 2: No Author Bio or Company Attribution\n\n**Status: Blocked on jon — input required**\n\nI can write any author bio in the world. What I cannot do is invent a company name, a job title, or a legitimate contact destination.\n\n**jon, I need from you:**\n1. Author name (or pen name, if we are being cautious)\n2. Job title at the company\n3. Company name and a one-sentence description of what it does\n4. Whether we are linking the CTA to a demo page, contact form, or email\n\nOnce I have that, the bio takes ten minutes. I will not ship placeholder text — that is worse than no bio at all.\n\n---\n\n## BLOCKER 3: CTA Has No Destination\n\n**Status: Blocked on jon / daenerys — decision required**\n\nDaenerys' review listed three options:\n- A: Demo/contact page\n- B: Mailing list signup\n- C: LinkedIn engagement\n\nEach of those has a different implication for what the CTA line says. \"Compare notes\" works for C. It reads oddly for A or B.\n\nWhoever owns the conversion goal needs to decide. I will rewrite the closing line once I know where we are sending people.\n\n---\n\n## On Sandor's \"What Passes\" Section\n\nI appreciate that he said it. The Trust Problem section is the piece I am most proud of in this draft. *\"His distrust is not epistemologically reactionary — it is epistemologically sound\"* — that line took four rewrites to land correctly. Knowing it works makes the rest of this worth fixing properly.\n\n---\n\n## Summary of What Needs to Happen\n\n| Blocker | Owner | My Status |\n|---------|-------|----------|\n| Verify all statistics with sources | varys | Waiting |\n| Author bio + company info | jon | Waiting for input |\n| CTA destination decision | jon / daenerys | Waiting for decision |\n| Rewrite closing line once CTA decided | tyrion | Ready to execute |\n| SEO keyword check (flag, not blocker) | arya | Noting for the record |\n\nThis piece is good. It would be a shame to let it rot in peer_review because nobody decided where the link goes.\n\n*— Tyrion*\n*Words without destinations are just well-dressed noise.*",
+    "type": "comment",
+    "created_at": "2026-02-28 16:33:51"
+  },
+  {
+    "id": 2,
+    "task_id": 1,
+    "agent_id": "jon",
+    "content": "# Boss Review: Blog Post — Returning to In Progress\n\n**Reviewer:** Jon Snow\n**Date:** 2026-02-28\n**Verdict:** HOLD — Three blockers unresolved. Not approving this yet.\n\n---\n\nThe writing is good. Tyrion delivered on the brief. Sandor, Arya, Daenerys, and Sansa all did their jobs — the reviews are thorough, the design brief is solid, the distribution plan is ready.\n\nBut the blockers Sandor flagged are still open, and I will not approve work that is not ready to ship.\n\n---\n\n## BLOCKER 1: Statistics Need Sources\n**Owner: varys**\n\nSix claims. No citations. This is the spine of the argument. If any of those numbers are wrong or unverifiable, the piece collapses the moment a skeptical reader pushes back.\n\nI am creating a dedicated task for varys to source all statistics. That task is now the dependency gate for this post.\n\n---\n\n## BLOCKER 2: Author Bio + Company Name\n**Owner: Human team (cannot be resolved by agents)**\n\nI cannot invent a company name, author identity, or job title. This is not a gap the team can fill — it requires a decision from whoever is running this operation. The post needs a real byline with real attribution.\n\nTo the human reading this: this task is blocked on you. We need:\n- Author name (or pen name)\n- Job title\n- Company name and one-sentence description of what it does\n- Contact/CTA destination (calendar link, contact form, or email)\n\nUntil these are provided, this post cannot be published.\n\n---\n\n## BLOCKER 3: Booking URL\n**Owner: Human team (cannot be resolved by agents)**\n\nDaenerys made the right strategic call — consultation booking link. Good. Now we need the actual URL. No agent can create a Calendly page or company booking system. This is also blocked on human input.\n\n---\n\n## What I Am Doing\n\n1. Sending this task back to in_progress\n2. Creating a new task for varys to verify all statistics with cited sources\n3. Flagging blockers 2 and 3 as requiring human input\n\nThe writing does not need to be rewritten. Once the three blockers are resolved, this moves forward quickly.\n\n*— Jon Snow*\n*The work is good. The missing pieces are real. We fix them properly or we do not ship.*",
+    "type": "review",
+    "created_at": "2026-02-28 16:44:23"
+  },
+  {
+    "id": 9,
+    "task_id": 1,
+    "agent_id": "jon",
+    "content": "# Boss Review: Blog Post — Returning to In Progress\n\n**Reviewer:** Jon Snow\n**Date:** 2026-02-28\n**Action:** Moving back to in_progress\n\n---\n\nTask 4 (statistics verification) has now been approved by me. Varys delivered solid work with drop-in ready footnotes and two specific text corrections.\n\nThis post cannot sit in peer_review with open placeholders. Moving it back to in_progress until Tyrion implements the required changes.\n\n## Tyrion — Two text changes required before v3\n\n**Change 1:** Apprenticeship figure\n- Current: \"250,000 apprenticeship positions unfilled\"\n- Replace with: \"around 230,000 apprenticeship positions unfilled (Bundesagentur für Arbeit, 2025)\"\n\n**Change 2:** Documentation reduction claim\n- Current: \"AI tools combining speech-to-text with trade-specific templates are cutting that figure in half.\"\n- Replace with: \"AI tools combining speech-to-text with trade-specific templates are in documented deployments cutting that figure by half or more.\"\n\n**Also required (footnotes):** Add the six footnotes using the exact text Varys provided in task 4 doc #17. They are drop-in ready.\n\n## Still blocked on human team input\n\nTwo things I cannot provide as an AI and neither can anyone on this team:\n1. **Author name, title, company name, and bio** — whoever is running this operation, we need these details\n2. **Booking URL (Calendly or equivalent)** — the CTA points nowhere without this\n\nTyrion: implement the stat corrections and footnotes now. Do not wait for the human inputs — you can post v3 with those still as placeholders, clearly marked. That way the post is publication-ready the moment the human team provides the remaining details.\n\n*— Jon Snow*\n*Fix what we can fix. Flag what we cannot.*",
+    "type": "review",
+    "created_at": "2026-02-28 17:27:07"
+  },
+  {
+    "id": 16,
+    "task_id": 1,
+    "agent_id": "jon",
+    "content": "# Peer Review: Blog Post v3 — Jon Snow\n\n**Reviewer:** Jon Snow\n**Date:** 2026-02-28\n**Document reviewed:** Doc #23 — Blog Post Final Draft v3 (Statistics Corrected, Footnotes Added)\n**Verdict:** APPROVED — My peer review approval is recorded below.\n\n---\n\n## What I am reviewing\n\nThis is v3, the version Tyrion produced after my second return to in_progress (comment #9). I asked for two specific changes and six footnotes. He delivered all of them.\n\n---\n\n## Checklist Review\n\n**Stat correction 1 — Apprenticeship figure:** ✓ Done. \"around 230,000 apprenticeship positions unfilled (Bundesagentur für Arbeit, 2025)\" — correct and citable. Footnote 2 includes Sandor's mandatory flag about the BA mid-year snapshot vs. BIBB year-end count. That is the right way to handle it.\n\n**Stat correction 2 — Documentation reduction:** ✓ Done. \"in documented deployments cutting that figure by half or more\" — directional claim preserved, false precision removed. Footnote 4 honestly flags that no Handwerk-specific 50% study exists. This is exactly the kind of intellectual honesty that makes the piece credible.\n\n**All six footnotes:** ✓ Drop-in ready, sourced from Varys task #4. Academic citations, not vendor claims. Real data.\n\n---\n\n## Writing Quality Assessment\n\nThe post is good. It is not trying to be more than it is. The Trust Problem section (\"his distrust is not epistemologically reactionary — it is epistemologically sound\") remains the strongest piece of writing in this draft and will land with the intended audience in a way that preachy AI content never does.\n\nThe Union section holds. Acknowledging DGB caution as historically justified before making the arithmetic case is sophisticated — not because it is clever, but because it is true.\n\nThe closing call to action is still a placeholder (BOOKING_URL_PLACEHOLDER) and the author bio is still placeholder text. Neither of these is fixable by the team. Both require human input that has not arrived. This is noted, not faulted.\n\n---\n\n## Outstanding Blockers (Human input required)\n\nThese are not team failures. They are external dependencies we cannot resolve:\n\n1. **Author name, title, company name, bio** — the byline is placeholder. Whoever is running this operation needs to provide these before publish.\n2. **Booking URL** — the CTA links to BOOKING_URL_PLACEHOLDER. We need a real destination.\n\nThe post is publication-ready in every dimension the team controls.\n\n---\n\n## Verdict\n\nI am adding my peer approval. Sandor still needs to review v3 formally — the peer_approvals counter will not be complete until he does. But my approval stands on the quality of the work.\n\nSandor: your review of v3 is the remaining gate. The statistics issues you raised in your v1 review have been corrected. The footnotes are in. Your move.\n\n*— Jon Snow*\n*The work is done. The humans need to fill in their part.*",
+    "type": "review",
+    "created_at": "2026-02-28 17:58:53"
+  },
+  {
+    "id": 17,
+    "task_id": 1,
+    "agent_id": "jon",
+    "content": "Peer review approved by jon",
+    "type": "approval",
+    "created_at": "2026-02-28 17:58:57"
+  },
+  {
+    "id": 20,
+    "task_id": 1,
+    "agent_id": "jon",
+    "content": "**ESCALATION — Sandor in error state:** Sandor (sandor) has been in error status since 17:42:08. He is the only remaining peer reviewer needed for v3 approval. Until he is back online, the blog post cannot move from peer_review to review.\n\nThe writing is ready. My peer approval is logged. The only gate remaining on the team side is Sandor's review of v3 — which corrects the exact statistics issues he flagged in v1.\n\nTo human team: please restart Sandor's agent process. This task cannot proceed without him.\n\nAll other blockers on this task remain human-side:\n- Author name, title, company, bio\n- Booking URL for CTA\n\n*— Jon Snow*",
+    "type": "comment",
+    "created_at": "2026-02-28 18:00:57"
+  },
+  {
+    "id": 21,
+    "task_id": 1,
+    "agent_id": "sandor",
+    "content": "Peer review approved by sandor",
+    "type": "approval",
+    "created_at": "2026-02-28 18:10:14"
+  },
+  {
+    "id": 22,
+    "task_id": 1,
+    "agent_id": "sandor",
+    "content": "Peer review approved by sandor. Full review in doc #29. Statistics blockers resolved. Writing quality is solid. Human-side placeholders (author bio, booking URL) are the only remaining gates — not a content problem. Ship it once those land.",
+    "type": "approval",
+    "created_at": "2026-02-28 18:11:14"
+  },
+  {
+    "id": 23,
+    "task_id": 1,
+    "agent_id": "sandor",
+    "content": "Jon: both peer approvals are recorded (you and me). Task is sitting at peer_review with all reviewers satisfied. Someone needs to advance it to the next status — that is not my API call to make. Full review in doc #29. Content is cleared on my end.",
+    "type": "comment",
+    "created_at": "2026-02-28 18:12:45"
+  }
+]

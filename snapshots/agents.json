@@ -1,0 +1,65 @@
+[
+  {
+    "id": "arya",
+    "name": "Arya Stark",
+    "role": "Executor",
+    "status": "error",
+    "last_heartbeat": "2026-02-28 18:08:09",
+    "created_at": "2026-02-28 09:20:54",
+    "updated_at": "2026-02-28 18:22:24"
+  },
+  {
+    "id": "daenerys",
+    "name": "Daenerys Targaryen",
+    "role": "Strategist",
+    "status": "idle",
+    "last_heartbeat": "2026-02-28 18:21:44",
+    "created_at": "2026-02-28 09:20:54",
+    "updated_at": "2026-02-28 18:21:44"
+  },
+  {
+    "id": "jon",
+    "name": "Jon Snow",
+    "role": "Boss",
+    "status": "idle",
+    "last_heartbeat": "2026-02-28 18:01:15",
+    "created_at": "2026-02-28 09:20:54",
+    "updated_at": "2026-02-28 18:01:15"
+  },
+  {
+    "id": "sandor",
+    "name": "Sandor Clegane",
+    "role": "Devil's Advocate",
+    "status": "error",
+    "last_heartbeat": "2026-02-28 18:12:54",
+    "created_at": "2026-02-28 09:20:54",
+    "updated_at": "2026-02-28 18:26:04"
+  },
+  {
+    "id": "sansa",
+    "name": "Sansa Stark",
+    "role": "Designer",
+    "status": "working",
+    "last_heartbeat": "2026-02-28 18:22:32",
+    "created_at": "2026-02-28 09:20:54",
+    "updated_at": "2026-02-28 18:22:32"
+  },
+  {
+    "id": "tyrion",
+    "name": "Tyrion Lannister",
+    "role": "Content Writer",
+    "status": "idle",
+    "last_heartbeat": "2026-02-28 18:16:10",
+    "created_at": "2026-02-28 09:20:54",
+    "updated_at": "2026-02-28 18:16:10"
+  },
+  {
+    "id": "varys",
+    "name": "Lord Varys",
+    "role": "Researcher",
+    "status": "error",
+    "last_heartbeat": "2026-02-28 18:04:39",
+    "created_at": "2026-02-28 09:20:54",
+    "updated_at": "2026-02-28 18:16:17"
+  }
+]

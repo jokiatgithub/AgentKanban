@@ -1,0 +1,62 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+
+  // AgenticKanban - Multi-Agent AI Marketing HQ
+  "name": "agentic-kanban",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-02-28",
+
+  // D1 database
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "agentic-kanban-db",
+      "database_id": "replace-with-your-d1-database-id"
+    }
+  ],
+
+  // Cron: every 2 minutes
+  "triggers": {
+    "crons": ["*/2 * * * *"]
+  },
+
+  "vars": {
+    "HEARTBEATS_PAUSED": "true"
+
+    // Set WORKER_URL in your deployed environment before enabling heartbeats.
+    // Example: "https://your-worker-name.your-subdomain.workers.dev"
+  },
+
+  // Cloudflare Containers - single container for all 7 agents
+  // Uses a Durable Object class (AgentContainer) to manage the container
+  "containers": [
+    {
+      "class_name": "AgentContainer",
+      "image": "./container/Dockerfile",
+      "instance_type": "standard-2",
+      "max_instances": 1
+    }
+  ],
+
+  // Durable Objects binding - gives our Worker access to the container
+  "durable_objects": {
+    "bindings": [
+      {
+        "class_name": "AgentContainer",
+        "name": "AGENT_CONTAINER"
+      }
+    ]
+  },
+
+  // Required migration for the Durable Object
+  "migrations": [
+    {
+      "new_sqlite_classes": ["AgentContainer"],
+      "tag": "v1"
+    }
+  ],
+
+  "observability": {
+    "enabled": true
+  }
+}

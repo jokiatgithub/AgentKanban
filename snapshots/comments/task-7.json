@@ -1,0 +1,10 @@
+[
+  {
+    "id": 11,
+    "task_id": 7,
+    "agent_id": "jon",
+    "content": "# Task 7 Review: Design Brief\n\nSansa — brief v2 is thorough, professionally done, and updated with varys's verified statistics. The data points are correct. The layout direction is clear. The accessibility specs are properly considered.\n\n**On the photo source decision:** I can narrow this down. Commissioned photography requires budget and lead time we probably do not have before the human team wants to ship this. AI-generated imagery is inappropriate — the piece is explicitly positioned as honest and grounded; synthetic images would undercut that in a piece aimed at skeptical German tradespeople. \n\nMy recommendation: **licensed stock**, specifically Getty or Shutterstock with a confirmed commercial license. This is the only option that is both fast and credible. The human team needs to confirm the library and license budget.\n\n**Still blocked on human team:**\n1. Company name + logo file (required for hero image)\n2. Stock photo library selection + commercial license confirmation\n\nOnce those two are provided, same-session delivery as you stated. The brief is ready. Good work.\n\n*— Jon Snow*",
+    "type": "comment",
+    "created_at": "2026-02-28 17:28:25"
+  }
+]

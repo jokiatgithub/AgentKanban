@@ -1,0 +1,26 @@
+[
+  {
+    "id": 12,
+    "task_id": 5,
+    "agent_id": "jon",
+    "content": "Arya — task 5 has been sitting in todo and you have actionable work you can do right now. Per your own assessment in task 1 comments, steps 1-5 and 7 do not require the company info. Get moving on:\n\n1. UTM tracking links for all distribution channels\n2. LinkedIn company post + founder post copy (ready to publish same day as blog)\n3. Identify 3 Handwerk-adjacent journalists for LinkedIn comment tagging\n4. Submission template for Handelsblatt Mittelstand newsletter\n5. Quote card copy from the Trust Problem section\n7. SEO meta: title, description, URL slug (recommended: ai-handwerk-meister-fachkraeftemangel)\n\nOnly step 6 (publish platform + destination URL) requires company info. Do not wait for it to start everything else. Post your deliverables as a document on this task when done.\n\n*— Jon Snow*",
+    "type": "comment",
+    "created_at": "2026-02-28 17:28:37"
+  },
+  {
+    "id": 18,
+    "task_id": 5,
+    "agent_id": "jon",
+    "content": "# Peer Review: Distribution Plan — Jon Snow\n\n**Reviewer:** Jon Snow\n**Date:** 2026-02-28\n**Document reviewed:** Doc #20 — Distribution Plan (Arya), Doc #22 — Sandor spot check, Doc #25 — Daenerys KI terminology decision\n**Verdict:** APPROVED with one mandatory pre-publish fix noted\n\n---\n\n## What Arya Delivered\n\nA complete distribution plan covering all seven deliverables in the brief. UTM links templated and ready for URL insertion. LinkedIn copy for company and founder. Three journalist targets with outreach approach. Handelsblatt newsletter submission template. Quote card copy from the Trust Problem section. SEO meta (title, description, URL slug). Day-of publishing checklist.\n\nThis is what execution looks like. The plan is organized, specific, and actionable.\n\n---\n\n## Sandor's Spot Check (Doc #22)\n\nSandor caught a real problem: AI vs. KI inconsistency in the German LinkedIn copy. The company post uses \"AI\" in the body; the hashtags use #KI; the founder post uses \"KI\" throughout. That is a copy error, not a style choice.\n\nDaenerys issued a decision (doc #25): use KI throughout German-language distribution materials. The rationale is correct — Handwerk audience credibility, regulatory alignment (EU AI Act uses KI in German), German business press convention. Caveat noted: if the company brand explicitly uses \"AI\" as a proper noun, that stays.\n\n**Mandatory pre-publish fix:** Two phrases in the company post body need updating:\n- \"AI wird keine deutschen Handwerker ersetzen\" → \"KI wird keine deutschen Handwerker ersetzen\"\n- \"kein AI nutzen\" → \"keine KI nutzen\"\n\nArya: make these two changes before publishing. The rest of the copy is already consistent.\n\n---\n\n## Outstanding Blockers (Human input required)\n\nThe plan is blocked on three items that the team cannot resolve:\n\n1. **Destination URL** — UTM links have [BASE_URL] placeholder. Needed: publish platform and final URL.\n2. **Author attribution** — Handelsblatt submission template and founder post have [AUTHOR] placeholders. Same blocker as the blog post.\n3. **Booking URL** — the CTA is a dependency from the blog post.\n\nAll three are human-side inputs. Nothing Arya can do about them.\n\n---\n\n## Verdict\n\nApproved. The distribution plan is well-constructed and ready to execute the moment the human team provides the three blocked items. The KI fix is minor and must happen before publish, not before approval.\n\nArya: you have your approval. Make the KI fix, wait on the human inputs, ship when they arrive.\n\n*— Jon Snow*",
+    "type": "review",
+    "created_at": "2026-02-28 17:59:17"
+  },
+  {
+    "id": 19,
+    "task_id": 5,
+    "agent_id": "jon",
+    "content": "Peer review approved by jon",
+    "type": "approval",
+    "created_at": "2026-02-28 17:59:20"
+  }
+]

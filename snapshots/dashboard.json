@@ -1,0 +1,258 @@
+{
+  "agents": [
+    {
+      "id": "jon",
+      "name": "Jon Snow",
+      "role": "Boss",
+      "status": "idle",
+      "last_heartbeat": "2026-02-28 18:01:15"
+    },
+    {
+      "id": "tyrion",
+      "name": "Tyrion Lannister",
+      "role": "Content Writer",
+      "status": "idle",
+      "last_heartbeat": "2026-02-28 18:16:10"
+    },
+    {
+      "id": "varys",
+      "name": "Lord Varys",
+      "role": "Researcher",
+      "status": "error",
+      "last_heartbeat": "2026-02-28 18:04:39"
+    },
+    {
+      "id": "daenerys",
+      "name": "Daenerys Targaryen",
+      "role": "Strategist",
+      "status": "idle",
+      "last_heartbeat": "2026-02-28 18:21:44"
+    },
+    {
+      "id": "arya",
+      "name": "Arya Stark",
+      "role": "Executor",
+      "status": "error",
+      "last_heartbeat": "2026-02-28 18:08:09"
+    },
+    {
+      "id": "sansa",
+      "name": "Sansa Stark",
+      "role": "Designer",
+      "status": "working",
+      "last_heartbeat": "2026-02-28 18:22:32"
+    },
+    {
+      "id": "sandor",
+      "name": "Sandor Clegane",
+      "role": "Devil's Advocate",
+      "status": "error",
+      "last_heartbeat": "2026-02-28 18:12:54"
+    }
+  ],
+  "task_counts": [
+    {
+      "status": "approved",
+      "count": 3
+    },
+    {
+      "status": "backlog",
+      "count": 4
+    },
+    {
+      "status": "peer_review",
+      "count": 1
+    },
+    {
+      "status": "review",
+      "count": 1
+    },
+    {
+      "status": "todo",
+      "count": 1
+    }
+  ],
+  "active_goals": 1,
+  "recent_activity": [
+    {
+      "id": 509,
+      "agent_id": "sandor",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent sandor failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sandor. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:54:03"
+    },
+    {
+      "id": 508,
+      "agent_id": "sandor",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":54}",
+      "created_at": "2026-02-28 18:54:00"
+    },
+    {
+      "id": 507,
+      "agent_id": "sansa",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent sansa failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sansa. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:52:04"
+    },
+    {
+      "id": 506,
+      "agent_id": "sansa",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":52}",
+      "created_at": "2026-02-28 18:52:01"
+    },
+    {
+      "id": 505,
+      "agent_id": "arya",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent arya failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are arya. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:50:04"
+    },
+    {
+      "id": 504,
+      "agent_id": "arya",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":50}",
+      "created_at": "2026-02-28 18:50:01"
+    },
+    {
+      "id": 503,
+      "agent_id": "daenerys",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent daenerys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are daenerys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:48:03"
+    },
+    {
+      "id": 502,
+      "agent_id": "daenerys",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":48}",
+      "created_at": "2026-02-28 18:48:00"
+    },
+    {
+      "id": 501,
+      "agent_id": "varys",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent varys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are varys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:46:06"
+    },
+    {
+      "id": 500,
+      "agent_id": "varys",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":46}",
+      "created_at": "2026-02-28 18:46:03"
+    },
+    {
+      "id": 499,
+      "agent_id": "tyrion",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent tyrion failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are tyrion. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:44:03"
+    },
+    {
+      "id": 498,
+      "agent_id": "tyrion",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":44}",
+      "created_at": "2026-02-28 18:44:01"
+    },
+    {
+      "id": 497,
+      "agent_id": "jon",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent jon failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are jon. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:42:03"
+    },
+    {
+      "id": 496,
+      "agent_id": "jon",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":42}",
+      "created_at": "2026-02-28 18:42:01"
+    },
+    {
+      "id": 495,
+      "agent_id": "sandor",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent sandor failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sandor. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:40:03"
+    },
+    {
+      "id": 494,
+      "agent_id": "sandor",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":40}",
+      "created_at": "2026-02-28 18:40:01"
+    },
+    {
+      "id": 493,
+      "agent_id": "sansa",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent sansa failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sansa. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:38:03"
+    },
+    {
+      "id": 492,
+      "agent_id": "sansa",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":38}",
+      "created_at": "2026-02-28 18:38:00"
+    },
+    {
+      "id": 491,
+      "agent_id": "arya",
+      "action": "heartbeat_failed",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"error\":\"Agent arya failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are arya. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+      "created_at": "2026-02-28 18:36:04"
+    },
+    {
+      "id": 490,
+      "agent_id": "arya",
+      "action": "heartbeat_triggered",
+      "entity_type": null,
+      "entity_id": null,
+      "details": "{\"minute\":36}",
+      "created_at": "2026-02-28 18:36:02"
+    }
+  ]
+}

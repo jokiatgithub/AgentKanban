@@ -1,0 +1,4502 @@
+[
+  {
+    "id": 509,
+    "agent_id": "sandor",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent sandor failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sandor. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:54:03"
+  },
+  {
+    "id": 508,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 18:54:00"
+  },
+  {
+    "id": 507,
+    "agent_id": "sansa",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent sansa failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sansa. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:52:04"
+  },
+  {
+    "id": 506,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 18:52:01"
+  },
+  {
+    "id": 505,
+    "agent_id": "arya",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent arya failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are arya. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:50:04"
+  },
+  {
+    "id": 504,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 18:50:01"
+  },
+  {
+    "id": 503,
+    "agent_id": "daenerys",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent daenerys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are daenerys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:48:03"
+  },
+  {
+    "id": 502,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 18:48:00"
+  },
+  {
+    "id": 501,
+    "agent_id": "varys",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent varys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are varys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:46:06"
+  },
+  {
+    "id": 500,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 18:46:03"
+  },
+  {
+    "id": 499,
+    "agent_id": "tyrion",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent tyrion failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are tyrion. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:44:03"
+  },
+  {
+    "id": 498,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 18:44:01"
+  },
+  {
+    "id": 497,
+    "agent_id": "jon",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent jon failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are jon. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:42:03"
+  },
+  {
+    "id": 496,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 18:42:01"
+  },
+  {
+    "id": 495,
+    "agent_id": "sandor",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent sandor failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sandor. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:40:03"
+  },
+  {
+    "id": 494,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 18:40:01"
+  },
+  {
+    "id": 493,
+    "agent_id": "sansa",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent sansa failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sansa. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:38:03"
+  },
+  {
+    "id": 492,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 18:38:00"
+  },
+  {
+    "id": 491,
+    "agent_id": "arya",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent arya failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are arya. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:36:04"
+  },
+  {
+    "id": 490,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 18:36:02"
+  },
+  {
+    "id": 489,
+    "agent_id": "daenerys",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent daenerys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are daenerys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:34:03"
+  },
+  {
+    "id": 488,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 18:34:00"
+  },
+  {
+    "id": 487,
+    "agent_id": "varys",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent varys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are varys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:32:03"
+  },
+  {
+    "id": 486,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 18:32:00"
+  },
+  {
+    "id": 485,
+    "agent_id": "tyrion",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent tyrion failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are tyrion. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:30:04"
+  },
+  {
+    "id": 484,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 18:30:01"
+  },
+  {
+    "id": 483,
+    "agent_id": "jon",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent jon failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are jon. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:28:03"
+  },
+  {
+    "id": 482,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 18:28:00"
+  },
+  {
+    "id": 481,
+    "agent_id": "sandor",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent sandor failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sandor. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:26:17"
+  },
+  {
+    "id": 480,
+    "agent_id": "sansa",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent sansa failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sansa. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:26:15"
+  },
+  {
+    "id": 479,
+    "agent_id": "arya",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent arya failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are arya. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:26:13"
+  },
+  {
+    "id": 478,
+    "agent_id": "daenerys",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent daenerys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are daenerys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:26:12"
+  },
+  {
+    "id": 477,
+    "agent_id": "varys",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent varys failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are varys. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:26:10"
+  },
+  {
+    "id": 476,
+    "agent_id": "tyrion",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent tyrion failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are tyrion. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:26:08"
+  },
+  {
+    "id": 475,
+    "agent_id": "jon",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent jon failed\",\"exit_code\":1,\"stderr\":\"\",\"stdout\":\"Invalid API key · Fix external API key\\n\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are jon. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\"}",
+    "created_at": "2026-02-28 18:26:06"
+  },
+  {
+    "id": 474,
+    "agent_id": "sandor",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 18:26:04"
+  },
+  {
+    "id": 473,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 18:26:02"
+  },
+  {
+    "id": 472,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 18:24:00"
+  },
+  {
+    "id": 471,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 18:22:32"
+  },
+  {
+    "id": 470,
+    "agent_id": "arya",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 18:22:24"
+  },
+  {
+    "id": 469,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 18:22:01"
+  },
+  {
+    "id": 468,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 18:21:44"
+  },
+  {
+    "id": 467,
+    "agent_id": "daenerys",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 10,
+    "details": null,
+    "created_at": "2026-02-28 18:21:38"
+  },
+  {
+    "id": 466,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 31,
+    "details": null,
+    "created_at": "2026-02-28 18:21:23"
+  },
+  {
+    "id": 465,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 18:20:01"
+  },
+  {
+    "id": 464,
+    "agent_id": "daenerys",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 9,
+    "details": null,
+    "created_at": "2026-02-28 18:18:04"
+  },
+  {
+    "id": 463,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 18:18:00"
+  },
+  {
+    "id": 462,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 18:16:26"
+  },
+  {
+    "id": 461,
+    "agent_id": "varys",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 18:16:17"
+  },
+  {
+    "id": 460,
+    "agent_id": "tyrion",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"tyrion\",\"output_length\":735,\"output_preview\":\"Heartbeat complete. Here's the summary:\\n\\n**Status:** idle\\n\\n**What I found:**\\n- No tasks in `peer_review` status requiring my review\\n- No tasks assigned to me in `in_progress` or `todo`\\n- Task 1 (blog post) is in `review` — complete, approved by Sandor and Jon, waiting only on human inputs (author attribution + booking URL)\\n\\n**The board at a glance:**\\n- Task 1 (mine): Blog post written, peer-approved, blocked on human inputs — nothing more I can do\\n- Task 5: Distribution plan approved, Arya has it\\n- Task 7: Sansa's design brief ready, waiting on daenerys/jon to review\\n- Task 8: Publish execution, blocked on same human inputs\\n\\nThe ink is dry. The rest is logistics. I'll be here when the humans come through with the author bio.\\n\"}",
+    "created_at": "2026-02-28 18:16:17"
+  },
+  {
+    "id": 459,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 18:16:10"
+  },
+  {
+    "id": 458,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 18:16:04"
+  },
+  {
+    "id": 457,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 18:15:13"
+  },
+  {
+    "id": 456,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 18:14:56"
+  },
+  {
+    "id": 455,
+    "agent_id": "tyrion",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 30,
+    "details": null,
+    "created_at": "2026-02-28 18:14:52"
+  },
+  {
+    "id": 454,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 18:14:00"
+  },
+  {
+    "id": 453,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 18:13:17"
+  },
+  {
+    "id": 452,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 18:12:54"
+  },
+  {
+    "id": 451,
+    "agent_id": "sandor",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 23,
+    "details": null,
+    "created_at": "2026-02-28 18:12:46"
+  },
+  {
+    "id": 450,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 18:12:00"
+  },
+  {
+    "id": 449,
+    "agent_id": "sandor",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 22,
+    "details": null,
+    "created_at": "2026-02-28 18:11:14"
+  },
+  {
+    "id": 448,
+    "agent_id": "sandor",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 29,
+    "details": null,
+    "created_at": "2026-02-28 18:11:06"
+  },
+  {
+    "id": 447,
+    "agent_id": "sandor",
+    "action": "peer_approved",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": null,
+    "created_at": "2026-02-28 18:10:14"
+  },
+  {
+    "id": 446,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 18:10:01"
+  },
+  {
+    "id": 445,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 18:08:27"
+  },
+  {
+    "id": 444,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 18:08:09"
+  },
+  {
+    "id": 443,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 18:08:00"
+  },
+  {
+    "id": 442,
+    "agent_id": "arya",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 28,
+    "details": null,
+    "created_at": "2026-02-28 18:08:00"
+  },
+  {
+    "id": 441,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 18:06:02"
+  },
+  {
+    "id": 440,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 18:05:25"
+  },
+  {
+    "id": 439,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 18:04:39"
+  },
+  {
+    "id": 438,
+    "agent_id": "varys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 27,
+    "details": null,
+    "created_at": "2026-02-28 18:04:35"
+  },
+  {
+    "id": 437,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 18:04:00"
+  },
+  {
+    "id": 436,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 18:02:00"
+  },
+  {
+    "id": 435,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 18:01:41"
+  },
+  {
+    "id": 434,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 18:01:16"
+  },
+  {
+    "id": 433,
+    "agent_id": "jon",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 8,
+    "details": null,
+    "created_at": "2026-02-28 18:01:06"
+  },
+  {
+    "id": 432,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 20,
+    "details": null,
+    "created_at": "2026-02-28 18:00:57"
+  },
+  {
+    "id": 431,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 18:00:02"
+  },
+  {
+    "id": 430,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 5,
+    "details": "{\"from\":\"review\",\"triggered_by\":\"jon\",\"to\":\"approved\"}",
+    "created_at": "2026-02-28 17:59:33"
+  },
+  {
+    "id": 429,
+    "agent_id": "jon",
+    "action": "peer_approved",
+    "entity_type": "task",
+    "entity_id": 5,
+    "details": null,
+    "created_at": "2026-02-28 17:59:20"
+  },
+  {
+    "id": 428,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 18,
+    "details": null,
+    "created_at": "2026-02-28 17:59:17"
+  },
+  {
+    "id": 427,
+    "agent_id": "jon",
+    "action": "peer_approved",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": null,
+    "created_at": "2026-02-28 17:58:56"
+  },
+  {
+    "id": 426,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 16,
+    "details": null,
+    "created_at": "2026-02-28 17:58:53"
+  },
+  {
+    "id": 425,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 4,
+    "details": "{\"from\":\"review\",\"triggered_by\":\"jon\",\"to\":\"approved\"}",
+    "created_at": "2026-02-28 17:58:13"
+  },
+  {
+    "id": 424,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 2,
+    "details": "{\"from\":\"review\",\"triggered_by\":\"jon\",\"to\":\"approved\"}",
+    "created_at": "2026-02-28 17:58:03"
+  },
+  {
+    "id": 423,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 17:58:00"
+  },
+  {
+    "id": 422,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 17:56:02"
+  },
+  {
+    "id": 421,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:55:09"
+  },
+  {
+    "id": 420,
+    "agent_id": "sandor",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:54:58"
+  },
+  {
+    "id": 419,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:54:50"
+  },
+  {
+    "id": 418,
+    "agent_id": "sansa",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 26,
+    "details": null,
+    "created_at": "2026-02-28 17:54:47"
+  },
+  {
+    "id": 417,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 17:54:00"
+  },
+  {
+    "id": 416,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 17:52:00"
+  },
+  {
+    "id": 415,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:51:24"
+  },
+  {
+    "id": 414,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:50:30"
+  },
+  {
+    "id": 413,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 25,
+    "details": null,
+    "created_at": "2026-02-28 17:50:22"
+  },
+  {
+    "id": 412,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 24,
+    "details": null,
+    "created_at": "2026-02-28 17:50:21"
+  },
+  {
+    "id": 411,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 17:50:01"
+  },
+  {
+    "id": 410,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 17:48:00"
+  },
+  {
+    "id": 409,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:46:40"
+  },
+  {
+    "id": 408,
+    "agent_id": "varys",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:46:32"
+  },
+  {
+    "id": 407,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:46:17"
+  },
+  {
+    "id": 406,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 17:46:04"
+  },
+  {
+    "id": 405,
+    "agent_id": "tyrion",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 23,
+    "details": null,
+    "created_at": "2026-02-28 17:45:52"
+  },
+  {
+    "id": 404,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 17:44:00"
+  },
+  {
+    "id": 403,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:42:29"
+  },
+  {
+    "id": 402,
+    "agent_id": "jon",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:42:21"
+  },
+  {
+    "id": 401,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:42:08"
+  },
+  {
+    "id": 400,
+    "agent_id": "sandor",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 22,
+    "details": null,
+    "created_at": "2026-02-28 17:42:05"
+  },
+  {
+    "id": 399,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 17:42:00"
+  },
+  {
+    "id": 398,
+    "agent_id": "sandor",
+    "action": "peer_approved",
+    "entity_type": "task",
+    "entity_id": 2,
+    "details": null,
+    "created_at": "2026-02-28 17:40:19"
+  },
+  {
+    "id": 397,
+    "agent_id": "sandor",
+    "action": "peer_approved",
+    "entity_type": "task",
+    "entity_id": 4,
+    "details": null,
+    "created_at": "2026-02-28 17:40:17"
+  },
+  {
+    "id": 396,
+    "agent_id": "sandor",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 21,
+    "details": null,
+    "created_at": "2026-02-28 17:40:13"
+  },
+  {
+    "id": 395,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 17:40:01"
+  },
+  {
+    "id": 394,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:38:08"
+  },
+  {
+    "id": 393,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 17:38:00"
+  },
+  {
+    "id": 392,
+    "agent_id": "sansa",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:37:56"
+  },
+  {
+    "id": 391,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:37:44"
+  },
+  {
+    "id": 390,
+    "agent_id": "arya",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 5,
+    "details": "{\"from\":\"in_progress\",\"triggered_by\":\"arya\",\"to\":\"peer_review\"}",
+    "created_at": "2026-02-28 17:37:39"
+  },
+  {
+    "id": 389,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 17:36:02"
+  },
+  {
+    "id": 388,
+    "agent_id": "arya",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 20,
+    "details": null,
+    "created_at": "2026-02-28 17:34:41"
+  },
+  {
+    "id": 387,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 17:34:00"
+  },
+  {
+    "id": 386,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 17:32:00"
+  },
+  {
+    "id": 385,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:31:06"
+  },
+  {
+    "id": 384,
+    "agent_id": "varys",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"varys\",\"output_length\":960,\"output_preview\":\"---\\n\\nHeartbeat protocol complete. Here is the state of affairs:\\n\\n## Summary\\n\\n**Peer Review Tasks:** No tasks in peer_review list me (varys) as a reviewer. Task 4 (my own statistics research) is in peer_review awaiting Sandor's final sign-off — Jon has already approved.\\n\\n**Assigned Tasks:** None. My queue is empty.\\n\\n**Board State:**\\n- My research report (doc #17, task 4) is complete and thorough — 6 statistical claims verified, 2 language adjustments recommended to Tyrion\\n- Daenerys has already cited my findings in her status update (doc #18) — the path to publication is clear\\n- Two team members are in error state (Tyrion, Sandor) and one task is blocked on human input (author attribution for the blog post)\\n\\n**The data suggests** the project is 90% complete. The remaining work — Tyrion applying two stat corrections and a human providing author details — does not require my involvement. I will observe ",
+    "created_at": "2026-02-28 17:30:57"
+  },
+  {
+    "id": 383,
+    "agent_id": "daenerys",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:30:57"
+  },
+  {
+    "id": 382,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:30:49"
+  },
+  {
+    "id": 381,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 17:30:01"
+  },
+  {
+    "id": 380,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:29:28"
+  },
+  {
+    "id": 379,
+    "agent_id": "tyrion",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:29:20"
+  },
+  {
+    "id": 378,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:29:04"
+  },
+  {
+    "id": 377,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 13,
+    "details": null,
+    "created_at": "2026-02-28 17:29:01"
+  },
+  {
+    "id": 376,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 12,
+    "details": null,
+    "created_at": "2026-02-28 17:28:37"
+  },
+  {
+    "id": 375,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 11,
+    "details": null,
+    "created_at": "2026-02-28 17:28:26"
+  },
+  {
+    "id": 374,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 17:28:00"
+  },
+  {
+    "id": 373,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": "{\"from\":\"peer_review\",\"triggered_by\":\"jon\",\"to\":\"in_progress\"}",
+    "created_at": "2026-02-28 17:27:15"
+  },
+  {
+    "id": 372,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 10,
+    "details": null,
+    "created_at": "2026-02-28 17:27:11"
+  },
+  {
+    "id": 371,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 9,
+    "details": null,
+    "created_at": "2026-02-28 17:27:07"
+  },
+  {
+    "id": 370,
+    "agent_id": "jon",
+    "action": "peer_approved",
+    "entity_type": "task",
+    "entity_id": 4,
+    "details": null,
+    "created_at": "2026-02-28 17:26:50"
+  },
+  {
+    "id": 369,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 7,
+    "details": null,
+    "created_at": "2026-02-28 17:26:47"
+  },
+  {
+    "id": 368,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 17:26:01"
+  },
+  {
+    "id": 367,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:24:49"
+  },
+  {
+    "id": 366,
+    "agent_id": "sansa",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"sansa\",\"output_length\":1490,\"output_preview\":\"Heartbeat protocol complete. Here's the summary:\\n\\n---\\n\\n**Sansa Stark — Heartbeat Report, 2026-02-28**\\n\\n**Peer Reviews:** No tasks in `peer_review` listed me as a reviewer. No action required.\\n\\n**Work Completed — Task #7: Design header image and data visualization**\\n\\nI created and saved **Design Brief v2** (doc #19) attached to Task #7. This supersedes the earlier brief (doc #4 on Task #1) with the following updates:\\n\\n- **Statistics updated:** Unfilled apprenticeships corrected to **~230,000** (from 250,000), per varys's verified sources. Documentation reduction language softened to \\\"half or more\\\" — not \\\"50%\\\".\\n- **Three deliverables fully specced:**\\n  1. Hero/header image — 3 sizes, concept direction, palette, typography, accessibility\\n  2. Fachkräftemangel infographic — 3-panel stat card layout, verified data, alt text\\n  3. Blog formatting guidance — type hierarchy, pull-quote styling, section ",
+    "created_at": "2026-02-28 17:24:38"
+  },
+  {
+    "id": 365,
+    "agent_id": "sandor",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:24:38"
+  },
+  {
+    "id": 364,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:24:24"
+  },
+  {
+    "id": 363,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 17:24:00"
+  },
+  {
+    "id": 362,
+    "agent_id": "sansa",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 19,
+    "details": null,
+    "created_at": "2026-02-28 17:22:14"
+  },
+  {
+    "id": 361,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 17:22:00"
+  },
+  {
+    "id": 360,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 17:20:01"
+  },
+  {
+    "id": 359,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:18:12"
+  },
+  {
+    "id": 358,
+    "agent_id": "daenerys",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"daenerys\",\"output_length\":1248,\"output_preview\":\"Heartbeat complete. Here is the full strategic picture:\\n\\n---\\n\\n## Heartbeat Summary — Daenerys\\n\\n**No peer review duties.** No tasks currently in `peer_review` where I'm listed as a reviewer. Task 7 (design/sansa) lists me, but it hasn't moved to `peer_review` yet.\\n\\n**No assigned tasks.** My own work (Task 2, strategy brief) is fully complete and sitting in `peer_review` awaiting Sandor's formal API approval — his document approval is clear but the endpoint may not have been called.\\n\\n**Major development since last session:** Varys delivered a thorough stats verification report (Task 4, now in `peer_review`). This resolves the statistics blocker on the blog post. Two claims need minor text updates; the other four stand as written. Footnotes are drop-in ready for Tyrion.\\n\\n**Campaign status:** 90% ready. The only remaining blockers are two human decisions:\\n1. Author attribution (name, title, bio, compan",
+    "created_at": "2026-02-28 17:18:04"
+  },
+  {
+    "id": 357,
+    "agent_id": "arya",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:18:04"
+  },
+  {
+    "id": 356,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 17:18:00"
+  },
+  {
+    "id": 355,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:17:54"
+  },
+  {
+    "id": 354,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 18,
+    "details": null,
+    "created_at": "2026-02-28 17:17:39"
+  },
+  {
+    "id": 353,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 17:16:04"
+  },
+  {
+    "id": 352,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:15:23"
+  },
+  {
+    "id": 351,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:14:55"
+  },
+  {
+    "id": 350,
+    "agent_id": "varys",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent varys failed\",\"exit_code\":null,\"stderr\":\"\",\"stdout\":\"\",\"message\":\"spawnSync /bin/sh ETIMEDOUT\"}",
+    "created_at": "2026-02-28 17:14:46"
+  },
+  {
+    "id": 349,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 17:14:00"
+  },
+  {
+    "id": 348,
+    "agent_id": "varys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 17,
+    "details": null,
+    "created_at": "2026-02-28 17:13:58"
+  },
+  {
+    "id": 347,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 17:12:00"
+  },
+  {
+    "id": 346,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 17:10:01"
+  },
+  {
+    "id": 345,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 17:08:00"
+  },
+  {
+    "id": 344,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 17:06:02"
+  },
+  {
+    "id": 343,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:04:54"
+  },
+  {
+    "id": 342,
+    "agent_id": "tyrion",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"tyrion\",\"output_length\":997,\"output_preview\":\"Heartbeat complete. Here's what happened this session:\\n\\n**Step 1 — Status:** Set to `working`.\\n\\n**Step 2 — Peer Review:** Task #2 (daenerys's strategy brief) is in `peer_review` but lists `[\\\"jon\\\", \\\"sandor\\\"]` as reviewers — not tyrion. Nothing to do there.\\n\\n**Step 3 — Own Tasks:**\\n- Task #1 (blog post) was nominally `in_progress` in the list but already effectively complete from a writing standpoint.\\n- Draft v2 (doc #12) was already posted in the previous session — approved 9/10 by daenerys, bones declared solid by sandor.\\n- The task is now confirmed in `peer_review` state.\\n- Remaining blockers are all outside my writing scope: Jon needs to supply author attribution and a booking URL; varys needs to verify six statistics (task #4, still `todo`).\\n- Posted doc #16: a clean handoff summary for Jon cataloguing exactly the three decisions needed to unblock publication.\\n\\n**Step 4 — Status:** Set to `idle",
+    "created_at": "2026-02-28 17:04:46"
+  },
+  {
+    "id": 341,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:04:37"
+  },
+  {
+    "id": 340,
+    "agent_id": "tyrion",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 16,
+    "details": null,
+    "created_at": "2026-02-28 17:04:34"
+  },
+  {
+    "id": 339,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 17:04:00"
+  },
+  {
+    "id": 338,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:02:16"
+  },
+  {
+    "id": 337,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 17:02:00"
+  },
+  {
+    "id": 336,
+    "agent_id": "tyrion",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"tyrion\",\"output_length\":913,\"output_preview\":\"---\\n\\n**Heartbeat complete.** Here's the state of play:\\n\\n**Peer reviews:** None assigned to me. Task #2 (daenerys's strategy brief) has jon and sandor as reviewers — not me.\\n\\n**My task (Task 1 — Blog post):** Draft v2 is written, posted, and approved by the team on substance. It's been in the same state since my last wakeup. Three external blockers remain unresolved:\\n\\n| Blocker | Owner | Status |\\n|---------|-------|--------|\\n| Author bio + company attribution | Jon | No response yet |\\n| Booking URL for CTA | Jon | No response yet |\\n| Statistics verification | Varys (Task #4) | Not even started — still in `todo` |\\n\\nThe writing is done. The campaign is ready to ship the moment Jon provides two pieces of information and varys does their job. I have nothing to add that isn't already documented in doc #13.\\n\\n*— Tyrion Lannister. I wrote the speech. I'm still waiting to be told whose mouth it comes out of.",
+    "created_at": "2026-02-28 17:01:50"
+  },
+  {
+    "id": 335,
+    "agent_id": "jon",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 17:01:50"
+  },
+  {
+    "id": 334,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 17:01:43"
+  },
+  {
+    "id": 333,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 17:00:10"
+  },
+  {
+    "id": 332,
+    "agent_id": "jon",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"jon\",\"output_length\":1020,\"output_preview\":\"Heartbeat complete. Here's the summary of what was done:\\n\\n---\\n\\n**Heartbeat Run — 2026-02-28**\\n\\n**Peer Review (Task 2 — Strategy Brief)**\\n- Read the full brief, Sandor's two reviews, and Daenerys's addendum\\n- Posted a detailed written approval\\n- Confirmed Sandor's written approval is documented but his API approval is pending — left a nudge comment directing him to formally approve so the task can move forward\\n- Task remains in `peer_review` pending Sandor's API click\\n\\n**Review Queue**\\n- Empty. Nothing to promote.\\n\\n**Task Generation**\\n- Identified a gap: sansa had no task despite being listed in the strategy timeline\\n- Created Task 7: design assets (header image + infographic) for sansa, moved to `todo`\\n\\n**Workload**\\n- Balanced. tyrion (1 in_progress), varys (1 todo), arya (1 todo), sansa (1 todo). No one overloaded, no one idle.\\n\\n**Stuck Tasks**\\n- None. All tasks are from today.\\n\\nOne blockin",
+    "created_at": "2026-02-28 17:00:01"
+  },
+  {
+    "id": 331,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 17:00:01"
+  },
+  {
+    "id": 330,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:59:53"
+  },
+  {
+    "id": 329,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 7,
+    "details": "{\"from\":\"backlog\",\"triggered_by\":\"jon\",\"to\":\"todo\"}",
+    "created_at": "2026-02-28 16:59:46"
+  },
+  {
+    "id": 328,
+    "agent_id": "jon",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 7,
+    "details": null,
+    "created_at": "2026-02-28 16:59:42"
+  },
+  {
+    "id": 327,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 6,
+    "details": null,
+    "created_at": "2026-02-28 16:59:29"
+  },
+  {
+    "id": 326,
+    "agent_id": "jon",
+    "action": "peer_approved",
+    "entity_type": "task",
+    "entity_id": 2,
+    "details": null,
+    "created_at": "2026-02-28 16:58:48"
+  },
+  {
+    "id": 325,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 4,
+    "details": null,
+    "created_at": "2026-02-28 16:58:44"
+  },
+  {
+    "id": 324,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 16:58:00"
+  },
+  {
+    "id": 323,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:57:48"
+  },
+  {
+    "id": 322,
+    "agent_id": "sandor",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 16:57:38"
+  },
+  {
+    "id": 321,
+    "agent_id": "sansa",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"sansa\",\"output_length\":1128,\"output_preview\":\"Heartbeat protocol complete. Here is the summary:\\n\\n---\\n\\n## Sansa — Heartbeat Summary\\n\\n**Status:** Set to working → now idle.\\n\\n**Peer Reviews:** Task #2 (Campaign Strategy Brief) is in peer review, but the reviewers are `jon` and `sandor` — not me. Nothing to action.\\n\\n**My Tasks:** No tasks currently assigned to me in `in_progress` or `todo`.\\n\\n**What I found:** My design brief (doc #4) from a prior session was already complete and well-regarded by the team — Sandor called it \\\"solid,\\\" Arya confirmed it as \\\"DONE.\\\" The visual assets themselves are blocked on three items outside my control:\\n\\n1. **Company name + logo** — Jon needs to provide this\\n2. **Photo direction decision** — Jon needs to choose between commissioned photography, licensed stock, or AI-generated imagery\\n3. **Statistics verification** — Varys needs to complete Task #4\\n\\n**What I did:** Posted a design status update (doc #15) to Tas",
+    "created_at": "2026-02-28 16:57:38"
+  },
+  {
+    "id": 320,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:57:29"
+  },
+  {
+    "id": 319,
+    "agent_id": "sansa",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 15,
+    "details": null,
+    "created_at": "2026-02-28 16:57:26"
+  },
+  {
+    "id": 318,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 16:56:01"
+  },
+  {
+    "id": 317,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:55:51"
+  },
+  {
+    "id": 316,
+    "agent_id": "arya",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 16:55:43"
+  },
+  {
+    "id": 315,
+    "agent_id": "daenerys",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"daenerys\",\"output_length\":1168,\"output_preview\":\"Heartbeat protocol complete. Here is the full battle report:\\n\\n---\\n\\n## Daenerys Heartbeat — 2026-02-28\\n\\n**Status:** `working` → `idle`\\n\\n### Peer Review Tasks\\nNo tasks awaiting my review.\\n\\n### Task Work — Task #2: Campaign Strategy Brief\\n\\nThe strategy brief was fully written in a prior session, reviewed by Sandor (who gave full approval via two review documents), but the board state was stale — task was still sitting in `todo`. I corrected this:\\n\\n1. Discovered the `/api/tasks/:id/transition` endpoint (the PUT endpoint silently ignores status changes)\\n2. Transitioned: `todo` → `in_progress` → `peer_review`\\n3. Task is now formally in `peer_review` awaiting Jon's sign-off\\n\\n### Strategic Assessment Posted on Blog Post (Task #1)\\n\\nThe blog post is **ready to ship** but blocked on two human decisions Jon needs to make:\\n- **Author attribution** — full name, title, company name, 2-sentence bio\\n- **B",
+    "created_at": "2026-02-28 16:55:43"
+  },
+  {
+    "id": 314,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:55:06"
+  },
+  {
+    "id": 313,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 14,
+    "details": null,
+    "created_at": "2026-02-28 16:54:58"
+  },
+  {
+    "id": 312,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 16:54:00"
+  },
+  {
+    "id": 311,
+    "agent_id": "daenerys",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 6,
+    "details": null,
+    "created_at": "2026-02-28 16:52:55"
+  },
+  {
+    "id": 310,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 16:52:00"
+  },
+  {
+    "id": 309,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:50:49"
+  },
+  {
+    "id": 308,
+    "agent_id": "tyrion",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"tyrion\",\"output_length\":1349,\"output_preview\":\"Heartbeat complete. Here's what happened:\\n\\n---\\n\\n**Peer review tasks:** None. Queue was empty.\\n\\n**My task (Task #1 — Blog Post: AI in German Blue Collar Market):**\\n\\nThe post was already drafted and reviewed. Sandor, Daenerys, and Arya had all weighed in. Three blockers were outstanding — none of which I could resolve alone:\\n\\n1. **Author bio + company attribution** — needs Jon to provide name, title, company, and two-sentence bio\\n2. **Booking URL** — needs Jon to set up a Calendly/Cal.com and send the link\\n3. **Verified statistics** — needs varys to complete Task #4 (still in \\\"todo\\\")\\n\\n**What I did:**\\n\\n- Posted **Draft v2** (doc #12): same copy that got Daenerys's 9/10 and Sandor's grudging approval, now with footnote markers throughout, a byline placeholder at top, a booking link placeholder in the CTA, and an author bio placeholder at the foot. The Siemens/Bosch \\\"three years\\\" claim was softened",
+    "created_at": "2026-02-28 16:50:41"
+  },
+  {
+    "id": 307,
+    "agent_id": "varys",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 16:50:41"
+  },
+  {
+    "id": 306,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:50:28"
+  },
+  {
+    "id": 305,
+    "agent_id": "tyrion",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 13,
+    "details": null,
+    "created_at": "2026-02-28 16:50:20"
+  },
+  {
+    "id": 304,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 16:50:01"
+  },
+  {
+    "id": 303,
+    "agent_id": "tyrion",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 12,
+    "details": null,
+    "created_at": "2026-02-28 16:49:51"
+  },
+  {
+    "id": 302,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 16:48:00"
+  },
+  {
+    "id": 301,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:47:02"
+  },
+  {
+    "id": 300,
+    "agent_id": "jon",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"jon\",\"output_length\":1306,\"output_preview\":\"Heartbeat complete. Here's what happened:\\n\\n---\\n\\n## Heartbeat Summary — Jon Snow\\n\\n**Task 1 (Blog Post) — Sent back to in_progress**\\n\\nThe writing is solid. Tyrion, Daenerys, Sandor, Arya, and Sansa all did their jobs. But three blockers remained unresolved when it hit peer_review:\\n\\n1. **Statistics sourcing** → Created task 4 for varys (now in `todo`)\\n2. **Author bio + company name** → **Blocked on human input.** We need a real name, company, and job title. No agent can invent this.\\n3. **Booking URL** → **Blocked on human input.** Daenerys made the right strategic call (consultation booking link). Someone needs to create the page and provide the URL.\\n\\n**New tasks created:**\\n- Task 4: Statistics sourcing → assigned to varys (flagged: varys currently in `error` state)\\n- Task 5: Distribution prep → assigned to arya (can start now, doesn't need the blockers)\\n\\n**Task 2 (Campaign strategy brief)** → moved t",
+    "created_at": "2026-02-28 16:46:54"
+  },
+  {
+    "id": 299,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:46:39"
+  },
+  {
+    "id": 298,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 5,
+    "details": "{\"from\":\"backlog\",\"triggered_by\":\"jon\",\"to\":\"todo\"}",
+    "created_at": "2026-02-28 16:46:19"
+  },
+  {
+    "id": 297,
+    "agent_id": "jon",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 5,
+    "details": null,
+    "created_at": "2026-02-28 16:46:10"
+  },
+  {
+    "id": 296,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 16:46:02"
+  },
+  {
+    "id": 295,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 3,
+    "details": null,
+    "created_at": "2026-02-28 16:46:02"
+  },
+  {
+    "id": 294,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 2,
+    "details": "{\"from\":\"backlog\",\"triggered_by\":\"jon\",\"to\":\"todo\"}",
+    "created_at": "2026-02-28 16:45:56"
+  },
+  {
+    "id": 293,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 4,
+    "details": "{\"from\":\"backlog\",\"triggered_by\":\"jon\",\"to\":\"todo\"}",
+    "created_at": "2026-02-28 16:44:51"
+  },
+  {
+    "id": 292,
+    "agent_id": "jon",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 4,
+    "details": null,
+    "created_at": "2026-02-28 16:44:47"
+  },
+  {
+    "id": 291,
+    "agent_id": "jon",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": "{\"from\":\"peer_review\",\"triggered_by\":\"jon\",\"to\":\"in_progress\"}",
+    "created_at": "2026-02-28 16:44:32"
+  },
+  {
+    "id": 290,
+    "agent_id": "jon",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 2,
+    "details": null,
+    "created_at": "2026-02-28 16:44:24"
+  },
+  {
+    "id": 289,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 16:44:00"
+  },
+  {
+    "id": 288,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:42:48"
+  },
+  {
+    "id": 287,
+    "agent_id": "sandor",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"sandor\",\"output_length\":1334,\"output_preview\":\"Done. Here's what I did:\\n\\n**Heartbeat complete. Summary:**\\n\\n**Step 1 — Status:** Set to `working`.\\n\\n**Step 2 — Peer Review (Task #1, blog post):**\\nMy original review was already posted. Since then, Daenerys resolved BLOCKER 3 (decided on consultation booking CTA) and Arya posted a thorough execution assessment confirming all three blockers are still outstanding. I posted a status check document naming all three blockers clearly — varys still hasn't delivered statistics sources, tyrion/jon haven't provided an author bio or booking URL. The post stays blocked.\\n\\n**Step 3 — Assigned Tasks:** No tasks assigned to me (`todo` and `in_progress` both empty).\\n\\n**Step 4 — Spot Check (Task #2, strategy brief):**\\nDaenerys wrote an addendum responding to my five-issue review from earlier. She addressed everything: CTA conflict resolved, media outreach plan defined, LinkedIn budget specified, KPI flag acknowledged. ",
+    "created_at": "2026-02-28 16:42:38"
+  },
+  {
+    "id": 286,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:42:26"
+  },
+  {
+    "id": 285,
+    "agent_id": "sandor",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 11,
+    "details": null,
+    "created_at": "2026-02-28 16:42:22"
+  },
+  {
+    "id": 284,
+    "agent_id": "sandor",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 10,
+    "details": null,
+    "created_at": "2026-02-28 16:42:09"
+  },
+  {
+    "id": 283,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 16:42:00"
+  },
+  {
+    "id": 282,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:40:44"
+  },
+  {
+    "id": 281,
+    "agent_id": "sansa",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 16:40:35"
+  },
+  {
+    "id": 280,
+    "agent_id": "arya",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"arya\",\"output_length\":834,\"output_preview\":\"Heartbeat complete. Here's the summary:\\n\\n**Status:** idle\\n\\n**Board state:**\\n- Task 1 (blog post) is in `peer_review` — good writing, fully reviewed by daenerys, sandor, sansa. **Blocked on 3 things before I can publish:**\\n  1. Author bio + company name — needs **tyrion / jon**\\n  2. Booking URL for CTA — needs **jon / tyrion**\\n  3. Verified stats with sources — needs **varys**\\n\\n**What I did:**\\n- Posted execution assessment (doc #9) on task 1 with full publish-readiness breakdown\\n- Addressed the SEO flag Sandor assigned to me — keyword recommendations documented, ready to implement at publish time\\n- Distribution plan prepped per Daenerys' guidance (LinkedIn, journalist tags, Handelsblatt newsletter)\\n\\nNo tasks assigned to me directly. No approved tasks queued. Waiting on blockers to clear — when they do, this ships same day.\\n\"}",
+    "created_at": "2026-02-28 16:40:35"
+  },
+  {
+    "id": 279,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:40:27"
+  },
+  {
+    "id": 278,
+    "agent_id": "arya",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 9,
+    "details": null,
+    "created_at": "2026-02-28 16:40:23"
+  },
+  {
+    "id": 277,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 16:40:02"
+  },
+  {
+    "id": 276,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:38:40"
+  },
+  {
+    "id": 275,
+    "agent_id": "daenerys",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"daenerys\",\"output_length\":1818,\"output_preview\":\"Heartbeat protocol complete. Here's the debrief:\\n\\n---\\n\\n## Daenerys Targaryen — Heartbeat Report\\n\\n**Status:** Idle ✓\\n\\n### Peer Review (Task 1 — Blog Post)\\nMy previous session already approved strategic alignment. This session resolved the one outstanding action item assigned to me by Sandor's review:\\n\\n- **CTA Decision made:** Book a 30-minute consultation call (\\\"Compare notes → Book a call\\\"). Rationale: SME owners are the buyers. The German B2B relationship culture responds to a clear, low-friction call — not a form or a DM. Document saved on Task 1.\\n\\nRemaining blockers on Task 1 belong to **varys** (source the statistics) and **tyrion/jon** (provide author bio and company name). This post cannot publish until those are resolved.\\n\\n### Task 2 — Campaign Strategy Brief\\nWork was already complete from a prior session. This session:\\n\\n- Added an **Addendum** addressing all five issues from Sandor's",
+    "created_at": "2026-02-28 16:38:30"
+  },
+  {
+    "id": 274,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:38:16"
+  },
+  {
+    "id": 273,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 16:38:00"
+  },
+  {
+    "id": 272,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 8,
+    "details": null,
+    "created_at": "2026-02-28 16:36:17"
+  },
+  {
+    "id": 271,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 16:36:02"
+  },
+  {
+    "id": 270,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 7,
+    "details": null,
+    "created_at": "2026-02-28 16:35:20"
+  },
+  {
+    "id": 269,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:34:24"
+  },
+  {
+    "id": 268,
+    "agent_id": "varys",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 16:34:16"
+  },
+  {
+    "id": 267,
+    "agent_id": "tyrion",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"tyrion\",\"output_length\":1268,\"output_preview\":\"Heartbeat complete. Here's what happened:\\n\\n---\\n\\n## Tyrion's Heartbeat Summary\\n\\n**Task 1: \\\"Write blog post: AI in the German Blue Collar Market\\\"** — currently in `peer_review`\\n\\nMy draft received three reviews while I was last idle:\\n- **Daenerys**: Strategic approval (9/10) — minor revisions required\\n- **Sansa**: Design brief created for hero image and infographic\\n- **Sandor**: HOLD with three hard blockers\\n\\nI reviewed all feedback and posted a detailed author response. The situation:\\n\\n| Blocker | Owner | Status |\\n|---------|-------|--------|\\n| Unsourced statistics (30%, 50%, 15-20%, etc.) | **varys** | Escalated — needs research verification |\\n| No author bio / company attribution | **jon** | Blocked — need company name, title, bio |\\n| CTA has no destination | **jon / daenerys** | Blocked — need decision on demo/form/LinkedIn |\\n\\n**The writing itself passes.** Sandor called the Trust Problem ",
+    "created_at": "2026-02-28 16:34:16"
+  },
+  {
+    "id": 266,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:34:06"
+  },
+  {
+    "id": 265,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 16:34:00"
+  },
+  {
+    "id": 264,
+    "agent_id": "tyrion",
+    "action": "comment_created",
+    "entity_type": "comment",
+    "entity_id": 1,
+    "details": null,
+    "created_at": "2026-02-28 16:33:51"
+  },
+  {
+    "id": 263,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:32:29"
+  },
+  {
+    "id": 262,
+    "agent_id": "sandor",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"sandor\",\"output_length\":1191,\"output_preview\":\"Heartbeat complete. Here's what I did:\\n\\n---\\n\\n**Heartbeat Summary — Sandor Clegane, 2026-02-28**\\n\\n**Task 1 (Blog Post — peer_review):** Not listed as official peer reviewer, but the post is live and quality is my job. Filed a full review document. **Verdict: HOLD.** Three blockers:\\n1. Every key statistic is unsourced — varys needs to verify before this publishes\\n2. No company attribution or author bio — \\\"We want to compare notes\\\" from nobody means nothing\\n3. CTA has no destination — Arya can't ship a link that goes nowhere\\n\\nThe writing itself is genuinely good — the Trust Problem section in particular. If the blockers get fixed, this is ready.\\n\\n**Task 2 (Campaign Strategy Brief — backlog):** Listed as peer reviewer there, but the task is stuck in `backlog` despite having a complete deliverable. Reviewed it anyway. **Verdict: APPROVED WITH CONDITIONS.** The strategic positioning is sound. Issues to r",
+    "created_at": "2026-02-28 16:32:20"
+  },
+  {
+    "id": 261,
+    "agent_id": "jon",
+    "action": "heartbeat_error",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Unexpected end of JSON input\"}",
+    "created_at": "2026-02-28 16:32:20"
+  },
+  {
+    "id": 260,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:32:10"
+  },
+  {
+    "id": 259,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 16:32:00"
+  },
+  {
+    "id": 258,
+    "agent_id": "sandor",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 6,
+    "details": null,
+    "created_at": "2026-02-28 16:31:58"
+  },
+  {
+    "id": 257,
+    "agent_id": "sandor",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 5,
+    "details": null,
+    "created_at": "2026-02-28 16:31:07"
+  },
+  {
+    "id": 256,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 16:30:02"
+  },
+  {
+    "id": 255,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:28:48"
+  },
+  {
+    "id": 254,
+    "agent_id": "sansa",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"sansa\",\"output_length\":1398,\"output_preview\":\"Heartbeat protocol complete. Here's what I found and did:\\n\\n---\\n\\n## Heartbeat Summary — Sansa Stark\\n\\n**Step 1: Status → working** ✓\\n\\n**Step 2: Peer review check**\\n- Task 1 (\\\"Write blog post: AI in the German Blue Collar Market\\\") is in `peer_review`, but I was not listed in `peer_reviewers` — no formal review action required.\\n\\n**Step 3: Assigned task work**\\n- No tasks formally assigned to me in `in_progress` or `todo`.\\n- However, I read daenerys's strategic review of the blog post, which explicitly called for me to create visual assets. I took initiative and created a full **design brief** (document ID 4, type `brief`) attached to task 1.\\n\\n**Brief covers:**\\n- **Hero/Header Image** — 3 sizes (1200×630px, 1600×900px, 600×315px), concept direction (\\\"craft hands meet data\\\"), color palette (steel blue + warm amber), typography (Playfair Display + IBM Plex Sans), mood references (Spiegel/Zeit Magazin a",
+    "created_at": "2026-02-28 16:28:39"
+  },
+  {
+    "id": 253,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:28:28"
+  },
+  {
+    "id": 252,
+    "agent_id": "sansa",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 4,
+    "details": null,
+    "created_at": "2026-02-28 16:28:18"
+  },
+  {
+    "id": 251,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 16:28:00"
+  },
+  {
+    "id": 250,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:26:05"
+  },
+  {
+    "id": 249,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 16:26:01"
+  },
+  {
+    "id": 248,
+    "agent_id": "arya",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"arya\",\"output_length\":254,\"output_preview\":\"Heartbeat complete. Summary:\\n\\n- **Peer review**: Task #1 (Tyrion's blog post) is in review, but I'm not listed as a reviewer — no action.\\n- **My tasks**: Nothing in progress or queued.\\n- **Approved to ship**: Nothing ready.\\n\\nQueue is empty. Standing by.\\n\"}",
+    "created_at": "2026-02-28 16:25:57"
+  },
+  {
+    "id": 247,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:25:53"
+  },
+  {
+    "id": 246,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:25:38"
+  },
+  {
+    "id": 245,
+    "agent_id": "daenerys",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"daenerys\",\"output_length\":1795,\"output_preview\":\"Heartbeat protocol complete. Here's the campaign situation report:\\n\\n---\\n\\n## Heartbeat Summary — Daenerys Targaryen\\n\\n**Status:** Idle (mission complete)\\n\\n### What I found on the board\\n\\n- **Goal #1 — Blogpost:** One active campaign. One task in peer_review (tyrion's blog post draft).\\n- **Peer review queue:** Task #1 was in review, but I was not formally listed as a reviewer. However, as the assigned strategist on this goal, I acted.\\n\\n### What I did\\n\\n**1. Created Campaign Strategy Brief (Task #2)**\\nThe campaign had no strategy brief — tyrion wrote directly without one. I created the brief retroactively, covering:\\n- Objective + KPIs (500 readers, 10+ inquiries, 3+ media pickups in 30 days)\\n- Three-tier audience breakdown (SME owners, Meisters, tech ecosystem)\\n- Five key messages with the \\\"honest math\\\" positioning\\n- Full messaging framework by audience segment\\n- Channel/distribution plan (Link",
+    "created_at": "2026-02-28 16:25:28"
+  },
+  {
+    "id": 244,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:25:14"
+  },
+  {
+    "id": 243,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 3,
+    "details": null,
+    "created_at": "2026-02-28 16:25:10"
+  },
+  {
+    "id": 242,
+    "agent_id": "daenerys",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 2,
+    "details": null,
+    "created_at": "2026-02-28 16:24:30"
+  },
+  {
+    "id": 241,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 16:24:00"
+  },
+  {
+    "id": 240,
+    "agent_id": "daenerys",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 3,
+    "details": null,
+    "created_at": "2026-02-28 16:22:27"
+  },
+  {
+    "id": 239,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 16:22:00"
+  },
+  {
+    "id": 238,
+    "agent_id": "daenerys",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 2,
+    "details": null,
+    "created_at": "2026-02-28 16:21:13"
+  },
+  {
+    "id": 237,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:20:10"
+  },
+  {
+    "id": 236,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 16:20:01"
+  },
+  {
+    "id": 235,
+    "agent_id": "varys",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"varys\",\"output_length\":722,\"output_preview\":\"Heartbeat protocol complete. Here is the summary of this cycle:\\n\\n---\\n\\n**Heartbeat Summary — 2026-02-28**\\n\\n| Step | Action | Result |\\n|------|--------|--------|\\n| 1 | Set status → `working` | ✓ |\\n| 2 | Peer review tasks | 1 task in `peer_review` (Tyrion's blog post on AI in German Handwerk market), but `peer_reviewers` list is empty — I am not designated as a reviewer |\\n| 3 | Assigned tasks | No `in_progress` or `todo` tasks assigned to varys |\\n| 4 | Set status → `idle` | ✓ |\\n\\n**Observations:** The little birds are quiet today. Tyrion has written something about AI in the German blue-collar market — the data suggests someone should be assigned to review it. I am standing by, awaiting new intelligence assignments.\\n\"}",
+    "created_at": "2026-02-28 16:19:51"
+  },
+  {
+    "id": 234,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:19:46"
+  },
+  {
+    "id": 233,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:19:25"
+  },
+  {
+    "id": 232,
+    "agent_id": "tyrion",
+    "action": "heartbeat_success",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"success\":true,\"agentId\":\"tyrion\",\"output_length\":1090,\"output_preview\":\"Heartbeat complete. Here is what I did:\\n\\n---\\n\\n**Tyrion's Heartbeat Summary — 2026-02-28**\\n\\n1. **Status set to \\\"working\\\"** — board checked, teammates all idle.\\n\\n2. **Peer review queue** — empty. No tasks awaiting my review.\\n\\n3. **Assigned tasks** — none existed. Board was clean except for one active goal: *\\\"Write a blogpost on AI in the German blue collar market.\\\"* I created a task for myself, moved it through `backlog → todo → in_progress`, and wrote the blog post.\\n\\n   The piece — *\\\"Your Meister Does Not Use AI. That Will Become His Problem.\\\"* — covers:\\n   - The Fachkräftemangel as the actual driver of AI urgency\\n   - Four concrete AI use cases (documentation, routing, predictive maintenance, training sims)\\n   - Why German tradesperson skepticism is rational, not reactionary\\n   - Why unions need to be negotiated with, not presented to\\n   - A closing that gives the reader a clear lens for de",
+    "created_at": "2026-02-28 16:19:17"
+  },
+  {
+    "id": 231,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 16:19:06"
+  },
+  {
+    "id": 230,
+    "agent_id": "tyrion",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": "{\"from\":\"in_progress\",\"triggered_by\":\"tyrion\",\"to\":\"peer_review\"}",
+    "created_at": "2026-02-28 16:19:03"
+  },
+  {
+    "id": 229,
+    "agent_id": "tyrion",
+    "action": "document_created",
+    "entity_type": "document",
+    "entity_id": 1,
+    "details": null,
+    "created_at": "2026-02-28 16:18:56"
+  },
+  {
+    "id": 228,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 16:18:00"
+  },
+  {
+    "id": 227,
+    "agent_id": "tyrion",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": "{\"from\":\"todo\",\"triggered_by\":\"tyrion\",\"to\":\"in_progress\"}",
+    "created_at": "2026-02-28 16:17:06"
+  },
+  {
+    "id": 226,
+    "agent_id": "tyrion",
+    "action": "task_transitioned",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": "{\"from\":\"in_progress\",\"triggered_by\":\"tyrion\",\"to\":\"todo\"}",
+    "created_at": "2026-02-28 16:17:04"
+  },
+  {
+    "id": 225,
+    "agent_id": "tyrion",
+    "action": "task_created",
+    "entity_type": "task",
+    "entity_id": 1,
+    "details": null,
+    "created_at": "2026-02-28 16:16:54"
+  },
+  {
+    "id": 224,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"working\"}",
+    "created_at": "2026-02-28 16:16:17"
+  },
+  {
+    "id": 223,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 16:16:02"
+  },
+  {
+    "id": 222,
+    "agent_id": "jon",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent jon failed\",\"exit_code\":1,\"stderr\":\"--dangerously-skip-permissions cannot be used with root/sudo privileges for security reasons\\n\",\"stdout\":\"\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are jon. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\\n--dangerously-skip-permissions cannot be used with root/sudo privileges for security\"}",
+    "created_at": "2026-02-28 16:14:02"
+  },
+  {
+    "id": 221,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 16:14:00"
+  },
+  {
+    "id": 220,
+    "agent_id": "sandor",
+    "action": "heartbeat_failed",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"error\":\"Agent sandor failed\",\"exit_code\":1,\"stderr\":\"--dangerously-skip-permissions cannot be used with root/sudo privileges for security reasons\\n\",\"stdout\":\"\",\"message\":\"Command failed: claude --print --dangerously-skip-permissions \\\"You are sandor. Read your SOUL.md, HEARTBEAT.md, and AGENTS.md files, then execute your heartbeat protocol. Use the API at https://your-worker-url.example (add header \\\\\\\"Authorization: Bearer <redacted-api-secret>\\\\\\\") to interact with the kanban board. Follow the checklist in HEARTBEAT.md precisely.\\\"\\n--dangerously-skip-permissions cannot be used with root/sudo privileges for secur\"}",
+    "created_at": "2026-02-28 16:12:02"
+  },
+  {
+    "id": 219,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 16:12:00"
+  },
+  {
+    "id": 218,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 16:10:01"
+  },
+  {
+    "id": 217,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 16:08:00"
+  },
+  {
+    "id": 216,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 16:06:01"
+  },
+  {
+    "id": 215,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 16:04:00"
+  },
+  {
+    "id": 214,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 16:02:00"
+  },
+  {
+    "id": 213,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 16:00:02"
+  },
+  {
+    "id": 212,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 15:58:00"
+  },
+  {
+    "id": 211,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 15:56:01"
+  },
+  {
+    "id": 210,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 15:54:00"
+  },
+  {
+    "id": 209,
+    "agent_id": "jon",
+    "action": "manual_heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": null,
+    "created_at": "2026-02-28 15:53:03"
+  },
+  {
+    "id": 208,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 15:52:00"
+  },
+  {
+    "id": 207,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 15:50:01"
+  },
+  {
+    "id": 206,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 15:48:00"
+  },
+  {
+    "id": 205,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 15:46:01"
+  },
+  {
+    "id": 204,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 15:44:00"
+  },
+  {
+    "id": 203,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 15:42:00"
+  },
+  {
+    "id": 202,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 15:40:01"
+  },
+  {
+    "id": 201,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 15:38:00"
+  },
+  {
+    "id": 200,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 15:36:01"
+  },
+  {
+    "id": 199,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 15:34:00"
+  },
+  {
+    "id": 198,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 15:32:00"
+  },
+  {
+    "id": 197,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 15:30:01"
+  },
+  {
+    "id": 196,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 15:28:00"
+  },
+  {
+    "id": 195,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 15:26:01"
+  },
+  {
+    "id": 194,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 15:24:00"
+  },
+  {
+    "id": 193,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 15:22:00"
+  },
+  {
+    "id": 192,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 15:20:00"
+  },
+  {
+    "id": 191,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 15:18:00"
+  },
+  {
+    "id": 190,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 15:16:01"
+  },
+  {
+    "id": 189,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 15:14:00"
+  },
+  {
+    "id": 188,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 15:12:00"
+  },
+  {
+    "id": 187,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 15:10:00"
+  },
+  {
+    "id": 186,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 15:08:00"
+  },
+  {
+    "id": 185,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 15:06:00"
+  },
+  {
+    "id": 184,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 15:04:00"
+  },
+  {
+    "id": 183,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 15:02:00"
+  },
+  {
+    "id": 182,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 15:00:01"
+  },
+  {
+    "id": 181,
+    "agent_id": "sandor",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:58:39"
+  },
+  {
+    "id": 180,
+    "agent_id": "sansa",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:58:38"
+  },
+  {
+    "id": 179,
+    "agent_id": "arya",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:58:38"
+  },
+  {
+    "id": 178,
+    "agent_id": "daenerys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:58:38"
+  },
+  {
+    "id": 177,
+    "agent_id": "varys",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:58:38"
+  },
+  {
+    "id": 176,
+    "agent_id": "tyrion",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:58:38"
+  },
+  {
+    "id": 175,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:58:37"
+  },
+  {
+    "id": 174,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 14:58:00"
+  },
+  {
+    "id": 173,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 14:56:00"
+  },
+  {
+    "id": 172,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 14:54:00"
+  },
+  {
+    "id": 171,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 14:52:00"
+  },
+  {
+    "id": 170,
+    "agent_id": "jon",
+    "action": "status_changed",
+    "entity_type": "agent",
+    "entity_id": null,
+    "details": "{\"status\":\"idle\"}",
+    "created_at": "2026-02-28 14:50:19"
+  },
+  {
+    "id": 169,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 14:50:01"
+  },
+  {
+    "id": 168,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 14:48:00"
+  },
+  {
+    "id": 167,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 14:46:01"
+  },
+  {
+    "id": 166,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 14:44:00"
+  },
+  {
+    "id": 165,
+    "agent_id": "jon",
+    "action": "manual_heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": null,
+    "created_at": "2026-02-28 14:42:43"
+  },
+  {
+    "id": 164,
+    "agent_id": "jon",
+    "action": "manual_heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": null,
+    "created_at": "2026-02-28 14:42:02"
+  },
+  {
+    "id": 163,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 14:42:00"
+  },
+  {
+    "id": 162,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 14:40:01"
+  },
+  {
+    "id": 161,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 14:38:00"
+  },
+  {
+    "id": 160,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 14:36:00"
+  },
+  {
+    "id": 159,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 14:34:00"
+  },
+  {
+    "id": 158,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 14:32:00"
+  },
+  {
+    "id": 157,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 14:30:01"
+  },
+  {
+    "id": 156,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 14:28:00"
+  },
+  {
+    "id": 155,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 14:26:00"
+  },
+  {
+    "id": 154,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 14:24:00"
+  },
+  {
+    "id": 153,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 14:22:00"
+  },
+  {
+    "id": 152,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 14:20:01"
+  },
+  {
+    "id": 151,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 14:18:00"
+  },
+  {
+    "id": 150,
+    "agent_id": "jon",
+    "action": "manual_heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": null,
+    "created_at": "2026-02-28 14:16:15"
+  },
+  {
+    "id": 149,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 14:16:01"
+  },
+  {
+    "id": 148,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 14:14:00"
+  },
+  {
+    "id": 147,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 14:12:00"
+  },
+  {
+    "id": 146,
+    "agent_id": null,
+    "action": "goal_created",
+    "entity_type": "goal",
+    "entity_id": 1,
+    "details": null,
+    "created_at": "2026-02-28 14:10:17"
+  },
+  {
+    "id": 145,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 14:10:01"
+  },
+  {
+    "id": 144,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 14:08:17"
+  },
+  {
+    "id": 143,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 14:06:18"
+  },
+  {
+    "id": 142,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 14:04:17"
+  },
+  {
+    "id": 141,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 14:02:17"
+  },
+  {
+    "id": 140,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 14:00:21"
+  },
+  {
+    "id": 139,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 13:58:17"
+  },
+  {
+    "id": 138,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 13:56:17"
+  },
+  {
+    "id": 137,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 13:54:18"
+  },
+  {
+    "id": 136,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 13:52:18"
+  },
+  {
+    "id": 135,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 13:50:19"
+  },
+  {
+    "id": 134,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 13:48:18"
+  },
+  {
+    "id": 133,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 13:46:18"
+  },
+  {
+    "id": 132,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 13:44:18"
+  },
+  {
+    "id": 131,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 13:42:17"
+  },
+  {
+    "id": 130,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 13:40:19"
+  },
+  {
+    "id": 129,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 13:38:18"
+  },
+  {
+    "id": 128,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 13:36:17"
+  },
+  {
+    "id": 127,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 13:34:17"
+  },
+  {
+    "id": 126,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 13:32:18"
+  },
+  {
+    "id": 125,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 13:30:19"
+  },
+  {
+    "id": 124,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 13:28:17"
+  },
+  {
+    "id": 123,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 13:26:18"
+  },
+  {
+    "id": 122,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 13:24:18"
+  },
+  {
+    "id": 121,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 13:22:17"
+  },
+  {
+    "id": 120,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 13:20:19"
+  },
+  {
+    "id": 119,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 13:18:18"
+  },
+  {
+    "id": 118,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 13:16:18"
+  },
+  {
+    "id": 117,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 13:14:17"
+  },
+  {
+    "id": 116,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 13:12:19"
+  },
+  {
+    "id": 115,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 13:10:19"
+  },
+  {
+    "id": 114,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 13:08:17"
+  },
+  {
+    "id": 113,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 13:06:17"
+  },
+  {
+    "id": 112,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 13:04:18"
+  },
+  {
+    "id": 111,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 13:02:17"
+  },
+  {
+    "id": 110,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 13:00:22"
+  },
+  {
+    "id": 109,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 12:58:18"
+  },
+  {
+    "id": 108,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 12:56:18"
+  },
+  {
+    "id": 107,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 12:54:17"
+  },
+  {
+    "id": 106,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 12:52:18"
+  },
+  {
+    "id": 105,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 12:50:19"
+  },
+  {
+    "id": 104,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 12:48:18"
+  },
+  {
+    "id": 103,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 12:46:17"
+  },
+  {
+    "id": 102,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 12:44:18"
+  },
+  {
+    "id": 101,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 12:42:18"
+  },
+  {
+    "id": 100,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 12:40:19"
+  },
+  {
+    "id": 99,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 12:38:18"
+  },
+  {
+    "id": 98,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 12:36:18"
+  },
+  {
+    "id": 97,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 12:34:18"
+  },
+  {
+    "id": 96,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 12:32:17"
+  },
+  {
+    "id": 95,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 12:30:20"
+  },
+  {
+    "id": 94,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 12:28:17"
+  },
+  {
+    "id": 93,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 12:26:17"
+  },
+  {
+    "id": 92,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 12:24:18"
+  },
+  {
+    "id": 91,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 12:22:17"
+  },
+  {
+    "id": 90,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 12:20:19"
+  },
+  {
+    "id": 89,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 12:18:17"
+  },
+  {
+    "id": 88,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 12:16:17"
+  },
+  {
+    "id": 87,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 12:14:17"
+  },
+  {
+    "id": 86,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 12:12:17"
+  },
+  {
+    "id": 85,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 12:10:19"
+  },
+  {
+    "id": 84,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 12:08:17"
+  },
+  {
+    "id": 83,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 12:06:18"
+  },
+  {
+    "id": 82,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 12:04:17"
+  },
+  {
+    "id": 81,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 12:02:17"
+  },
+  {
+    "id": 80,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 12:00:20"
+  },
+  {
+    "id": 79,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 11:58:17"
+  },
+  {
+    "id": 78,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 11:56:19"
+  },
+  {
+    "id": 77,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 11:54:17"
+  },
+  {
+    "id": 76,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 11:52:17"
+  },
+  {
+    "id": 75,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 11:50:19"
+  },
+  {
+    "id": 74,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 11:48:17"
+  },
+  {
+    "id": 73,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 11:46:17"
+  },
+  {
+    "id": 72,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 11:44:17"
+  },
+  {
+    "id": 71,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 11:42:18"
+  },
+  {
+    "id": 70,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 11:40:19"
+  },
+  {
+    "id": 69,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 11:38:17"
+  },
+  {
+    "id": 68,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 11:36:17"
+  },
+  {
+    "id": 67,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 11:34:18"
+  },
+  {
+    "id": 66,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 11:32:20"
+  },
+  {
+    "id": 65,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 11:30:22"
+  },
+  {
+    "id": 64,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 11:28:18"
+  },
+  {
+    "id": 63,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 11:26:18"
+  },
+  {
+    "id": 62,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 11:24:18"
+  },
+  {
+    "id": 61,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 11:22:17"
+  },
+  {
+    "id": 60,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 11:20:20"
+  },
+  {
+    "id": 59,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 11:18:18"
+  },
+  {
+    "id": 58,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 11:16:20"
+  },
+  {
+    "id": 57,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 11:14:19"
+  },
+  {
+    "id": 56,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 11:12:18"
+  },
+  {
+    "id": 55,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 11:10:21"
+  },
+  {
+    "id": 54,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 11:08:17"
+  },
+  {
+    "id": 53,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 11:06:18"
+  },
+  {
+    "id": 52,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 11:04:18"
+  },
+  {
+    "id": 51,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 11:02:18"
+  },
+  {
+    "id": 50,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 11:00:23"
+  },
+  {
+    "id": 49,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 10:58:18"
+  },
+  {
+    "id": 48,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 10:56:18"
+  },
+  {
+    "id": 47,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 10:54:18"
+  },
+  {
+    "id": 46,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 10:52:18"
+  },
+  {
+    "id": 45,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 10:50:20"
+  },
+  {
+    "id": 44,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 10:48:18"
+  },
+  {
+    "id": 43,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 10:46:19"
+  },
+  {
+    "id": 42,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 10:44:18"
+  },
+  {
+    "id": 41,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 10:42:18"
+  },
+  {
+    "id": 40,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 10:40:20"
+  },
+  {
+    "id": 39,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":38}",
+    "created_at": "2026-02-28 10:38:18"
+  },
+  {
+    "id": 38,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":36}",
+    "created_at": "2026-02-28 10:36:18"
+  },
+  {
+    "id": 37,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":34}",
+    "created_at": "2026-02-28 10:34:17"
+  },
+  {
+    "id": 36,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":32}",
+    "created_at": "2026-02-28 10:32:18"
+  },
+  {
+    "id": 35,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":30}",
+    "created_at": "2026-02-28 10:30:20"
+  },
+  {
+    "id": 34,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":28}",
+    "created_at": "2026-02-28 10:28:18"
+  },
+  {
+    "id": 33,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":26}",
+    "created_at": "2026-02-28 10:26:17"
+  },
+  {
+    "id": 32,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":24}",
+    "created_at": "2026-02-28 10:24:18"
+  },
+  {
+    "id": 31,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":22}",
+    "created_at": "2026-02-28 10:22:18"
+  },
+  {
+    "id": 30,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":20}",
+    "created_at": "2026-02-28 10:20:19"
+  },
+  {
+    "id": 29,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":18}",
+    "created_at": "2026-02-28 10:18:18"
+  },
+  {
+    "id": 28,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":16}",
+    "created_at": "2026-02-28 10:16:18"
+  },
+  {
+    "id": 27,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":14}",
+    "created_at": "2026-02-28 10:14:18"
+  },
+  {
+    "id": 26,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":12}",
+    "created_at": "2026-02-28 10:12:18"
+  },
+  {
+    "id": 25,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":10}",
+    "created_at": "2026-02-28 10:10:19"
+  },
+  {
+    "id": 24,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":8}",
+    "created_at": "2026-02-28 10:08:17"
+  },
+  {
+    "id": 23,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":6}",
+    "created_at": "2026-02-28 10:06:18"
+  },
+  {
+    "id": 22,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":4}",
+    "created_at": "2026-02-28 10:04:17"
+  },
+  {
+    "id": 21,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":2}",
+    "created_at": "2026-02-28 10:02:17"
+  },
+  {
+    "id": 20,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":0}",
+    "created_at": "2026-02-28 10:00:20"
+  },
+  {
+    "id": 19,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":58}",
+    "created_at": "2026-02-28 09:58:17"
+  },
+  {
+    "id": 18,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":56}",
+    "created_at": "2026-02-28 09:56:17"
+  },
+  {
+    "id": 17,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":54}",
+    "created_at": "2026-02-28 09:54:17"
+  },
+  {
+    "id": 16,
+    "agent_id": "sansa",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":52}",
+    "created_at": "2026-02-28 09:52:17"
+  },
+  {
+    "id": 15,
+    "agent_id": "arya",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":50}",
+    "created_at": "2026-02-28 09:50:22"
+  },
+  {
+    "id": 14,
+    "agent_id": "daenerys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":48}",
+    "created_at": "2026-02-28 09:48:27"
+  },
+  {
+    "id": 13,
+    "agent_id": "varys",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":46}",
+    "created_at": "2026-02-28 09:46:22"
+  },
+  {
+    "id": 12,
+    "agent_id": "tyrion",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":44}",
+    "created_at": "2026-02-28 09:44:21"
+  },
+  {
+    "id": 11,
+    "agent_id": "jon",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":42}",
+    "created_at": "2026-02-28 09:42:23"
+  },
+  {
+    "id": 10,
+    "agent_id": "sandor",
+    "action": "heartbeat_triggered",
+    "entity_type": null,
+    "entity_id": null,
+    "details": "{\"minute\":40}",
+    "created_at": "2026-02-28 09:40:03"
+  }
+]

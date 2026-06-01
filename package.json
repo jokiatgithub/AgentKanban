@@ -1,0 +1,28 @@
+{
+  "name": "agentic-kanban",
+  "version": "0.1.0",
+  "description": "Multi-Agent AI Marketing HQ - 7 GoT-themed agents coordinate as a marketing team",
+  "private": true,
+  "scripts": {
+    "dev": "npm run build:agents && wrangler dev",
+    "deploy": "npm run build:agents && wrangler deploy",
+    "build:agents": "node scripts/build-agent-configs.js",
+    "typecheck": "tsc --noEmit",
+    "db:schema": "wrangler d1 execute agentic-kanban-db --file=schema.sql",
+    "db:seed": "wrangler d1 execute agentic-kanban-db --file=scripts/seed-agents.sql",
+    "db:schema:local": "wrangler d1 execute agentic-kanban-db --local --file=schema.sql",
+    "db:seed:local": "wrangler d1 execute agentic-kanban-db --local --file=scripts/seed-agents.sql",
+    "db:setup": "npm run db:schema && npm run db:seed",
+    "db:setup:local": "npm run db:schema:local && npm run db:seed:local",
+    "test:flow": "bash scripts/test-flow.sh"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@cloudflare/containers": "^0.1.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241230.0",
+    "typescript": "^5.7.0",
+    "wrangler": "^4.69.0"
+  }
+}

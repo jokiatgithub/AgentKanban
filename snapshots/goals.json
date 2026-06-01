@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "title": "Blogpost",
+    "description": "Write a blogpost on AI in the german blue collar market.",
+    "status": "active",
+    "assigned_agents": "[\"jon\",\"tyrion\",\"varys\",\"sandor\",\"daenerys\"]",
+    "created_at": "2026-02-28 14:10:17",
+    "updated_at": "2026-02-28 14:14:19"
+  }
+]

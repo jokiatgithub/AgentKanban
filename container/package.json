@@ -1,0 +1,9 @@
+{
+  "name": "agentic-kanban-container",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Container runtime for AgenticKanban agents",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
