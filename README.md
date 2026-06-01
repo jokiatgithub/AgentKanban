@@ -16,6 +16,8 @@ Start here if you want to understand the project rather than only run it:
 - [Operating Model](docs/OPERATING_MODEL.md): why the system is shaped around inspectable agent work
 - [Architecture](docs/ARCHITECTURE.md): Worker, D1, Container, dashboard, and heartbeat flow
 - [Roadmap](docs/ROADMAP.md): practical next steps and current non-goals
+- [Project History](docs/PROJECT_HISTORY.md): public provenance and release history policy
+- [Changelog](CHANGELOG.md): real changes and future release notes
 - [Development Notes](docs/DEVELOPMENT.md): generated files, checks, and contributor workflow
 - [Contributing](CONTRIBUTING.md): how to propose useful changes
 - [Security Policy](SECURITY.md): how to handle secrets and vulnerability reports
