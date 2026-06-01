@@ -1,8 +1,24 @@
 # AgenticKanban
 
 [![CI](https://github.com/jokiatgithub/AgenticKanban-public/actions/workflows/ci.yml/badge.svg)](https://github.com/jokiatgithub/AgenticKanban-public/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 AgenticKanban is a multi-agent AI marketing HQ. It combines a Cloudflare Worker API, a Cloudflare Container that runs Claude Code heartbeats, a D1 database, and a React dashboard for supervising goals, tasks, reviews, documents, and activity.
+
+## Project Status
+
+AgenticKanban is an early prototype. The public repo is meant to make the idea understandable and runnable, not to claim production readiness. The near-term focus is trustworthy workflow behavior, local development ergonomics, and better operator visibility.
+
+## Sensemaking Docs
+
+Start here if you want to understand the project rather than only run it:
+
+- [Operating Model](docs/OPERATING_MODEL.md): why the system is shaped around inspectable agent work
+- [Architecture](docs/ARCHITECTURE.md): Worker, D1, Container, dashboard, and heartbeat flow
+- [Roadmap](docs/ROADMAP.md): practical next steps and current non-goals
+- [Development Notes](docs/DEVELOPMENT.md): generated files, checks, and contributor workflow
+- [Contributing](CONTRIBUTING.md): how to propose useful changes
+- [Security Policy](SECURITY.md): how to handle secrets and vulnerability reports
 
 The system is organized around seven role-based agents inspired by Game of Thrones characters:
 

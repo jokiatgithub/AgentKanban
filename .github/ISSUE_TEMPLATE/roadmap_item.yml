@@ -1,0 +1,33 @@
+name: Roadmap item
+description: Turn a roadmap idea into a trackable issue.
+title: "Roadmap: "
+labels:
+  - roadmap
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should be true when this is done?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What belongs in the first useful version?
+    validations:
+      required: true
+  - type: textarea
+    id: not_scope
+    attributes:
+      label: Not in scope
+      description: What should this explicitly avoid?
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance checks
+      description: Concrete checks, commands, or behavior that prove this is done.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
