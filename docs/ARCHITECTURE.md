@@ -1,6 +1,6 @@
 # Architecture
 
-AgenticKanban has four main surfaces:
+AgentKanban has four main surfaces:
 
 1. **Cloudflare Worker**: API gateway, task workflow engine, scheduler entrypoint
 2. **Cloudflare D1**: persistent state for agents, goals, tasks, comments, documents, and activity

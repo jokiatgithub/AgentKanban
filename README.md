@@ -1,13 +1,13 @@
-# AgenticKanban
+# AgentKanban
 
-[![CI](https://github.com/jokiatgithub/AgenticKanban-public/actions/workflows/ci.yml/badge.svg)](https://github.com/jokiatgithub/AgenticKanban-public/actions/workflows/ci.yml)
+[![CI](https://github.com/jokiatgithub/AgentKanban/actions/workflows/ci.yml/badge.svg)](https://github.com/jokiatgithub/AgentKanban/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-AgenticKanban is a multi-agent AI marketing HQ. It combines a Cloudflare Worker API, a Cloudflare Container that runs Claude Code heartbeats, a D1 database, and a React dashboard for supervising goals, tasks, reviews, documents, and activity.
+AgentKanban is a multi-agent AI marketing HQ. It combines a Cloudflare Worker API, a Cloudflare Container that runs Claude Code heartbeats, a D1 database, and a React dashboard for supervising goals, tasks, reviews, documents, and activity.
 
 ## Project Status
 
-AgenticKanban is an early prototype. The public repo is meant to make the idea understandable and runnable, not to claim production readiness. The near-term focus is trustworthy workflow behavior, local development ergonomics, and better operator visibility.
+AgentKanban is an early prototype. The public repo is meant to make the idea understandable and runnable, not to claim production readiness. The near-term focus is trustworthy workflow behavior, local development ergonomics, and better operator visibility.
 
 ## Sensemaking Docs
 

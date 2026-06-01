@@ -1,13 +1,13 @@
 #!/bin/bash
 # =============================================================
-# AgenticKanban Container Entrypoint
+# AgentKanban Container Entrypoint
 # Sets up the workspace for Claude Code, then starts the HTTP server
 # that listens for heartbeat triggers from the Cloudflare Worker.
 # =============================================================
 
 set -e
 
-echo "=== AgenticKanban Container Starting ==="
+echo "=== AgentKanban Container Starting ==="
 echo "Running as user: $(whoami)"
 echo "HOME: $HOME"
 

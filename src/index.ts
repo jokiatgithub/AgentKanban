@@ -1,5 +1,5 @@
 // ============================================================
-// AgenticKanban - Main Cloudflare Worker
+// AgentKanban - Main Cloudflare Worker
 // This is the API gateway. All agents and the human user talk to
 // this Worker to read/write tasks, comments, goals, etc.
 // ============================================================
@@ -173,7 +173,7 @@ export default {
 
       // --- HEALTH CHECK ---
       if (path === '/' || path === '/health') {
-        return json({ status: 'ok', service: 'agentic-kanban' });
+        return json({ status: 'ok', service: 'agent-kanban' });
       }
 
       return json({ error: 'Not found' }, 404);

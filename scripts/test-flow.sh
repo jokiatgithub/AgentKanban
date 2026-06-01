@@ -1,6 +1,6 @@
 #!/bin/bash
 # =============================================================
-# AgenticKanban - Full Workflow Test
+# AgentKanban - Full Workflow Test
 # Tests every API endpoint and the complete task lifecycle:
 # backlog → todo → in_progress → peer_review → review → approved → done
 #
@@ -14,7 +14,7 @@ BASE="${1:-http://localhost:8787}"
 SECRET="${2:-test-secret}"
 AUTH="Authorization: Bearer $SECRET"
 
-echo "=== AgenticKanban API Test ==="
+echo "=== AgentKanban API Test ==="
 echo "Base URL: $BASE"
 echo ""
 

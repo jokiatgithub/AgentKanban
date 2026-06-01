@@ -98,7 +98,7 @@ app.post('/heartbeat', async (req, res) => {
     const gitDir = path.join(workDir, '.git');
     if (!fs.existsSync(gitDir)) {
       console.log(`Initializing git repo in ${workDir}...`);
-      execSync('git init && git config user.email "agent@agentic-kanban.dev" && git config user.name "AgentBot"', {
+      execSync('git init && git config user.email "agent@agent-kanban.dev" && git config user.name "AgentBot"', {
         cwd: workDir,
         timeout: 10000,
       });
@@ -112,7 +112,7 @@ app.post('/heartbeat', async (req, res) => {
     }
 
     // Write a CLAUDE.md that tells OpenClaw about the API
-    const claudeMd = `# AgenticKanban Agent Workspace
+    const claudeMd = `# AgentKanban Agent Workspace
 
 You are agent "${agentId}". Read SOUL.md for your personality and HEARTBEAT.md for your instructions.
 

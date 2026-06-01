@@ -1,4 +1,4 @@
-# AgenticKanban - Single container running all 7 agents
+# AgentKanban - Single container running all 7 agents
 # Uses Node.js 20 + Claude Code (headless)
 # One container handles all agents - personality injected per heartbeat
 

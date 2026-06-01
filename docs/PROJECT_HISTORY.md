@@ -1,10 +1,10 @@
 # Project History
 
-This document records the public-facing provenance and activity policy for AgenticKanban.
+This document records the public-facing provenance and activity policy for AgentKanban.
 
 ## Provenance Policy
 
-AgenticKanban started as a private prototype. The public candidate is intentionally prepared from a clean source tree so private local history, credentials, and machine-specific deployment details do not become part of the public repository.
+AgentKanban started as a private prototype. The public candidate is intentionally prepared from a clean source tree so private local history, credentials, and machine-specific deployment details do not become part of the public repository.
 
 The project should not represent the following as public activity unless they actually happened:
 

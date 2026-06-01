@@ -1,6 +1,6 @@
 # Contributing
 
-AgenticKanban is an early-stage project. The best contributions make the system easier to understand, safer to run, or more useful as a working multi-agent kanban.
+AgentKanban is an early-stage project. The best contributions make the system easier to understand, safer to run, or more useful as a working multi-agent kanban.
 
 ## Good First Contributions
 

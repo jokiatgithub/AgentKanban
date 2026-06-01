@@ -1,5 +1,5 @@
 // ============================================================
-// TypeScript types for the entire AgenticKanban system
+// TypeScript types for the entire AgentKanban system
 // These define the shape of our data and the rules for task flow
 // ============================================================
 

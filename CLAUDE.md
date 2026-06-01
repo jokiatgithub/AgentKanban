@@ -1,4 +1,4 @@
-# AgenticKanban - Multi-Agent AI Marketing HQ
+# AgentKanban - Multi-Agent AI Marketing HQ
 
 ## Project Overview
 A multi-agent AI system ("HQ") that runs 13 AI agents as a coordinated marketing team. Agents work autonomously on heartbeat schedules, review each other's work through a peer review system, and track everything in a database. Inspired by Game of Thrones characters.

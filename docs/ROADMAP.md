@@ -2,7 +2,7 @@
 
 This is a maintainer-authored roadmap based on the current codebase. It is a proposal for what to build next, not a claim about existing public users, outside demand, or past community activity.
 
-The product direction is simple: make AgenticKanban easier to run locally, easier to inspect, and safer to let agents touch.
+The product direction is simple: make AgentKanban easier to run locally, easier to inspect, and safer to let agents touch.
 
 ## 0.1 Public-Ready Foundation
 

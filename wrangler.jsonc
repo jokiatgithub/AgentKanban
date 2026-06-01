@@ -1,8 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
 
-  // AgenticKanban - Multi-Agent AI Marketing HQ
-  "name": "agentic-kanban",
+  // AgentKanban - Multi-Agent AI Marketing HQ
+  "name": "agent-kanban",
   "main": "src/index.ts",
   "compatibility_date": "2026-02-28",
 
@@ -10,7 +10,7 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "agentic-kanban-db",
+      "database_name": "agent-kanban-db",
       "database_id": "replace-with-your-d1-database-id"
     }
   ],

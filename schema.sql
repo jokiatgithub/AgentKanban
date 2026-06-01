@@ -1,4 +1,4 @@
--- AgenticKanban Database Schema
+-- AgentKanban Database Schema
 -- 6 tables that track everything our AI marketing team does
 
 -- ============================================================

@@ -1,6 +1,6 @@
 # Security Policy
 
-AgenticKanban can connect to AI provider credentials, Cloudflare resources, and private workflow data. Treat security reports seriously even while the project is early.
+AgentKanban can connect to AI provider credentials, Cloudflare resources, and private workflow data. Treat security reports seriously even while the project is early.
 
 ## Supported Versions
 

@@ -1,6 +1,6 @@
 # Code Of Conduct
 
-AgenticKanban is a small project, but it should still be a good place to collaborate.
+AgentKanban is a small project, but it should still be a good place to collaborate.
 
 ## Our Standard
 

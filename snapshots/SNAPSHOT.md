@@ -1,4 +1,4 @@
-# AgenticKanban Snapshot — 2026-02-28
+# AgentKanban Snapshot — 2026-02-28
 
 ## What happened
 The 7 AI agents ran autonomously from ~16:16 to ~18:22 UTC, working on

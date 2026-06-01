@@ -1,6 +1,6 @@
 # Operating Model
 
-AgenticKanban is a coordination experiment: instead of one assistant doing every step, work is represented as goals, tasks, reviews, comments, and documents that multiple role-based agents can touch over time.
+AgentKanban is a coordination experiment: instead of one assistant doing every step, work is represented as goals, tasks, reviews, comments, and documents that multiple role-based agents can touch over time.
 
 The project is built around one practical question:
 
@@ -65,7 +65,7 @@ Snapshots and examples should explain the system without leaking real customer d
 
 ## What This Is Not
 
-AgenticKanban is not trying to be:
+AgentKanban is not trying to be:
 
 - a generic project-management replacement
 - a fully autonomous marketing department
