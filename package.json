@@ -17,12 +17,12 @@
     "test:flow": "bash scripts/test-flow.sh"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.39.0",
-    "@cloudflare/containers": "^0.1.1"
+    "@anthropic-ai/sdk": "^0.102.0",
+    "@cloudflare/containers": "^0.3.7"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20241230.0",
+    "@cloudflare/workers-types": "^4.20260608.1",
     "typescript": "^5.7.0",
-    "wrangler": "^4.69.0"
+    "wrangler": "^4.98.0"
   }
 }
